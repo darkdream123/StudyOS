@@ -7,9 +7,9 @@
 - [x] Mistake notebook and Study OS planner handoff added.
 - [x] Timed mock-test grading engine and negative marking added.
 - [x] Spaced-repetition flashcard scheduler added.
-- [ ] Import a curated, independently verified historical question dataset.
-- [ ] Add full timed mock-test engine, negative marking and detailed review.
-- [ ] Add chapter/topic flashcards and spaced repetition scheduling.
+- [ ] Import a curated, independently verified historical question dataset (currently empty; no fake records added).
+- [x] Add timed mock-test engine and negative marking; [ ] add richer per-question review/explanations.
+- [x] Add flashcards and SM-2-style spaced repetition scheduling.
 - [ ] Add PDF viewer, bookmarks, highlights and OCR pipeline.
 - [ ] Add automatic circular/deadline monitor and source refresh workflow.
 - [ ] Complete English localization and accessibility audit.
@@ -28,4 +28,4 @@
 - [ ] Complete Play Console policy review and publish only after owner approval.
 
 ## Current release status
-The Job Exam Prep module is a usable early-stage local-first PWA workspace and resource catalog. It is not yet a complete national question bank, full mock-test platform, PDF ingestion system, multi-device cloud app or Play Store release.
+The Job Exam Prep module is a browser-tested early-stage local-first PWA workspace, question-pack practice tool, timed mock-test/flashcard lab and resource catalog. It is not yet a complete national question bank, full mock-test platform, PDF ingestion system, multi-device cloud app or Play Store release.

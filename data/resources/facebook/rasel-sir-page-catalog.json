@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0.0",
+  "collection_id": "fb-rasel-sir-page-catalog-2026-12",
+  "page": {
+    "name": "রাসেল স্যার",
+    "page_id": "61569474368875",
+    "canonical_url": "https://www.facebook.com/61569474368875/",
+    "page_type": "Education website",
+    "collection_scope": "Publicly visible posts, videos, image posts and links discovered through public Facebook pages and public search results.",
+    "access_status": "partial_public_access",
+    "limitation": "The page home/feed redirects to login_required. Only public posts and indexed results that were independently accessible were catalogued. This is not a complete export of the page."
+  },
+  "collection": {
+    "inspected_at": "2026-12-23",
+    "method": [
+      "Public page/post fetch",
+      "Public search scoped to exact page ID",
+      "Outbound link extraction from public post"
+    ],
+    "total_records": 8,
+    "file_downloads": 0,
+    "media_rehosted": false,
+    "notes": [
+      "Only links and metadata are stored; Facebook media is not copied or rehosted.",
+      "The PDF link was found in a comment thread on the NSI/PWD post, not in the original math suggestion post.",
+      "The PDF extraction has encoding/OCR quality issues in Bengali text; inspect the original PDF before using any transcribed text.",
+      "Teacher suggestions and class videos are not verified official previous-year exam papers.",
+      "No exam-year provenance or verified repetition counts are assigned unless a primary paper is available."
+    ]
+  },
+  "resources": [
+    {
+      "id": "rasel-dgss-math-suggestion",
+      "title": "সমাজসেবা ফাইনাল সাজেশন — গণিত",
+      "type": "facebook_image_post",
+      "subjects": [
+        "গণিত"
+      ],
+      "exam_targets": [
+        "সমাজসেবা অধিদপ্তর"
+      ],
+      "source_url": "https://www.facebook.com/61569474368875/posts/122205982664649145/",
+      "related_catalog_file": "data/resources/facebook/rasel-sir-dgss-math-suggestion.json",
+      "asset_count": 5,
+      "asset_links": [
+        "https://www.facebook.com/photo/?fbid=122205976874649145&set=pcb.122205982664649145",
+        "https://www.facebook.com/photo/?fbid=122205976892649145&set=pcb.122205982664649145",
+        "https://www.facebook.com/photo/?fbid=122205976940649145&set=pcb.122205982664649145",
+        "https://www.facebook.com/photo/?fbid=122205977120649145&set=pcb.122205982664649145",
+        "https://www.facebook.com/photo/?fbid=122205977222649145&set=pcb.122205982664649145"
+      ],
+      "extraction_status": "partially_transcribed_needs_review",
+      "historical_question_status": "not_verified",
+      "notes": "22 question records are in the linked JSON. Several lines/options conflict with calculations; Q16 was not visible. Do not use as verified past-paper questions."
+    },
+    {
+      "id": "rasel-nsi-pwd-pdf-post",
+      "title": "NSI ও পানি উন্নয়ন — ককটেল PDF সংগ্রহ পোস্ট",
+      "type": "facebook_resource_announcement",
+      "subjects": [
+        "বাংলা",
+        "English grammar"
+      ],
+      "exam_targets": [
+        "NSI",
+        "পানি উন্নয়ন বোর্ড",
+        "BCS",
+        "Bank",
+        "NTRCA",
+        "Primary",
+        "10–20 grade"
+      ],
+      "source_url": "https://www.facebook.com/61569474368875/posts/122204361992649145/",
+      "linked_resources": [
+        {
+          "title": "32.pdf",
+          "type": "google_drive_pdf",
+          "url": "https://drive.google.com/file/d/1GMu0vdi1KAg-2AKH2VEwSvSAQXm0iilR/view",
+          "pages": 7,
+          "observed_content": "English grammar: causative verbs (make, let, get, have, help), exercises and answer keys; includes some cited previous-year question labels such as DU 2008–09.",
+          "access_status": "public_fetch_extracted",
+          "extraction_quality": "partial; Bengali explanatory text appears garbled due to legacy font/encoding",
+          "rights_status": "unknown; link only, do not redistribute or mirror the PDF",
+          "source_locator": "Outbound Google Drive link discovered in a comment on the Facebook post."
+        }
+      ],
+      "extraction_status": "metadata_and_pdf_text_partial",
+      "historical_question_status": "mixed_secondary_material_needs_source_verification",
+      "notes": "The post requests users to comment 'Done' to receive the PDF. One Drive link was publicly visible in a comment. The document contains promotional/course text as well as grammar notes."
+    },
+    {
+      "id": "rasel-guideline-class",
+      "title": "Guideline Class",
+      "type": "facebook_video",
+      "subjects": [
+        "General job preparation"
+      ],
+      "exam_targets": [
+        "BCS",
+        "Bank",
+        "Primary",
+        "NTRCA",
+        "Government"
+      ],
+      "source_url": "https://www.facebook.com/61569474368875/videos/1698461242067734/",
+      "public_metadata": {
+        "views": 22000,
+        "reactions": 766,
+        "comments": 967
+      },
+      "extraction_status": "video_metadata_only_playback_unavailable",
+      "notes": "Publicly visible metadata. Video playback/transcript was not retrieved."
+    },
+    {
+      "id": "rasel-mcq-mistake-video",
+      "title": "৯৯% চাকরি প্রার্থী এই প্রশ্নটি ভুল করে",
+      "type": "facebook_video",
+      "subjects": [
+        "Unspecified MCQ / question-solving"
+      ],
+      "source_url": "https://www.facebook.com/61569474368875/videos/2276158296573648/",
+      "published_at": "2026-11-08",
+      "public_metadata": {
+        "views": 8700,
+        "reactions": 139,
+        "comments": 3
+      },
+      "extraction_status": "metadata_only_transcript_not_captured",
+      "notes": "Page post was publicly visible; question and explanation were not captured. Do not create a question-bank entry from the title alone."
+    },
+    {
+      "id": "rasel-math-long-class",
+      "title": "১ ক্লাসেই ২/৩ নাম্বার কমন গবেষণামূলক প্রশ্ন সমাধান ক্লাস — গণিত",
+      "type": "facebook_video",
+      "subjects": [
+        "গণিত"
+      ],
+      "source_url": "https://www.facebook.com/61569474368875/videos/1452517023387251/",
+      "duration": "31:22",
+      "extraction_status": "listing_metadata_only",
+      "notes": "Discovered in the public related-videos list on another page-owned video; transcript not captured."
+    },
+    {
+      "id": "rasel-english-long-class",
+      "title": "১ ক্লাসেই ২/৩ নাম্বার কমন গবেষণামূলক প্রশ্ন সমাধান ক্লাস — ইংরেজি",
+      "type": "facebook_video",
+      "subjects": [
+        "English"
+      ],
+      "source_url": "https://www.facebook.com/61569474368875/videos/975057402204622/",
+      "duration": "36:51",
+      "extraction_status": "listing_metadata_only",
+      "notes": "Discovered in the public related-videos list; transcript not captured."
+    },
+    {
+      "id": "rasel-ict-long-class",
+      "title": "১ ক্লাসেই ২/৩ নাম্বার কমন গবেষণামূলক প্রশ্ন সমাধান ক্লাস — ICT",
+      "type": "facebook_video",
+      "subjects": [
+        "ICT"
+      ],
+      "source_url": "https://www.facebook.com/61569474368875/videos/2252746275307020/",
+      "duration": "48:35",
+      "extraction_status": "listing_metadata_only",
+      "notes": "Discovered in the public related-videos list; transcript not captured."
+    },
+    {
+      "id": "rasel-bangla-long-class",
+      "title": "১ ক্লাসেই ২/৩ নাম্বার কমন গবেষণামূলক প্রশ্ন সমাধান ক্লাস — বাংলা",
+      "type": "facebook_video",
+      "subjects": [
+        "বাংলা"
+      ],
+      "source_url": "https://www.facebook.com/61569474368875/videos/1188540010317931/",
+      "duration": "43:45",
+      "extraction_status": "listing_metadata_only",
+      "notes": "Discovered in the public related-videos list; transcript not captured."
+    }
+  ],
+  "next_collection_targets": [
+    "Read the four long class videos and capture transcripts only where publicly available.",
+    "Inspect comments on the NSI/PWD post for additional public, non-expiring resource links; do not message commenters or request gated content.",
+    "Search more posts by the exact page ID and add only page-owned sources.",
+    "Manually review and convert the 32.pdf Bengali font encoding before extracting questions.",
+    "Keep all exam/year claims unverified until matched to original exam papers."
+  ]
+}

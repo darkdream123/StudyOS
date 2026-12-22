@@ -62,3 +62,19 @@ These repositories were inspected through their public README/license files on 2
 - Evidence-aware content data separated from app code.
 
 The existing Study OS implementation takes inspiration from these feature patterns only; it does not copy their code, UI assets, or question datasets.
+
+
+## Open-source project review (GitHub, 2026-12-22)
+
+| Project | License / architecture | Useful ideas | Reuse decision |
+|---|---|---|---|
+| [9Th-Grade AI](https://github.com/9thgradeai/9th-grade-ai-next) | MIT code; Next.js 16, React 19, Prisma/Postgres; Node 22+; AI provider configuration for tutor features | 330+ question bank claimed in README, 10-subject/348-node syllabus taxonomy, custom exam engine, mock tests, SM-2 flashcards, adaptive planner, bilingual AI tutor, question image solver, tests and API routes | Strongest full-stack architecture reference. Code may be reused under MIT terms, but evaluate dependencies and secrets before migration. It is not a drop-in static Vercel app. |
+| [BCS Console](https://github.com/SangbitDas/bcs-console) | GPL-3.0 code; BCS-focused web app and Android APK link in README | Exam engine, syllabus-aware preparation, topic taxonomy, question bank and offline/mobile design | Reuse only if willing to comply with GPL-3.0 obligations for derivative distributions. Do not copy its branding. |
+| [Job Exam Helper / Job Candidate Suite](https://github.com/tbahsan/job-candidate-suite) | MIT code; Bengali-first offline PWA | Teletalk photo/signature sizing, age/eligibility calculator, cadre preference strategy, offline syllabus tracking | Useful complementary tools; candidate personal data should remain local and secure. |
+| [BCS Preliminary Question Bank dataset](https://github.com/SangbitDas/bcs-dataset) | Code is MIT, but **dataset is not MIT**. Its DATA_LICENSE.md says underlying questions, explanations and images remain copyrighted by original publishers and the repo does not grant a redistribution license. | Repository claims 5,350 questions across 41 BCS exams and documents its provenance | **Do not import or rehost its question data** without permission from the rights holders. This is a key example of why repository-level MIT badges do not automatically license datasets. |
+
+### Architecture recommendation
+The existing Study OS is a static, local-first PWA. Keep that lightweight edition as the free offline shell, but use 9Th-Grade AI as the strongest reference if/when a full multi-user version is built. A full-stack migration would require PostgreSQL/Supabase, secure environment variables, migrations, authentication or an explicit single-user mode, RLS/access rules, and a verified content pipeline. Do not assume AI API features are free simply because the repository is MIT.
+
+### Content-rights finding
+A repository can license its source code while explicitly withholding rights to the question dataset. Study OS must store separate code, question-content and PDF rights metadata. A public GitHub URL is not permission to copy the underlying exam content.

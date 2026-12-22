@@ -11,7 +11,7 @@ Free, open-source, Bengali-first study dashboard and Bangladesh job-exam prepara
 - Local JSON backup and offline-first PWA shell.
 
 ## Exam coverage
-BCS (preliminary/written/viva), BPSC non-cadre, bank recruitment, primary teacher, NTRCA, ministry/directorate, railway, police, nursing/health, Bangladesh Judicial Service, Bar Council and other public recruitment.
+BCS, BPSC non-cadre, public and private banks, primary teacher, NTRCA, ministries/directorates, railway, police, defence, nursing/health, ICT/technical, corporate/NGO, public universities, Bangladesh Judicial Service, Bar Council and other public recruitment.
 
 ## Run locally
 Serve the repository root over HTTP (required for ES modules and service workers):

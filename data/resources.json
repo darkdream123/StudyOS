@@ -611,5 +611,54 @@
     "rights": "Third-party job portal. Use as a discovery source; confirm vacancies on the employer's own website.",
     "description": "Private-sector job discovery and recruitment listings; not a government authority.",
     "browserAuditStatus": "not_checked"
+  },
+  {
+    "id": "british-council-grammar",
+    "title": "British Council LearnEnglish Grammar",
+    "titleBn": "ব্রিটিশ কাউন্সিল — ইংরেজি গ্রামার",
+    "type": "study_resources",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Private Bank & Financial Institutions",
+      "Primary Teacher",
+      "NTRCA"
+    ],
+    "subjects": [
+      "English",
+      "Grammar",
+      "Vocabulary"
+    ],
+    "url": "https://learnenglish.britishcouncil.org/grammar",
+    "verified": "reputable_free_learning_resource",
+    "access": "free_public",
+    "rights": "Free learning content on the provider site; follow its terms.",
+    "description": "Free grammar reference and practice for English preparation.",
+    "browserAuditStatus": "not_checked"
+  },
+  {
+    "id": "khan-academy-arithmetic",
+    "title": "Khan Academy Arithmetic",
+    "titleBn": "খান একাডেমি — পাটিগণিত",
+    "type": "study_resources",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Private Bank & Financial Institutions",
+      "Primary Teacher",
+      "Other Public Recruitment"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Arithmetic",
+      "Percentage",
+      "Ratio"
+    ],
+    "url": "https://www.khanacademy.org/math/arithmetic",
+    "verified": "reputable_free_learning_resource",
+    "access": "free_public",
+    "rights": "Free educational resources; follow provider terms.",
+    "description": "Free arithmetic lessons and practice for quantitative aptitude.",
+    "browserAuditStatus": "not_checked"
   }
 ]

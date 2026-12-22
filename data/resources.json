@@ -332,5 +332,81 @@
     "access": "free_public",
     "rights": "Official public education board website; check individual publication rights",
     "description": "Official NCTB website for curriculum and government textbook information. Use only publicly released textbooks and observe notices."
+  },
+  {
+    "id": "9thgradeai-open-source",
+    "title": "9Th-Grade AI — open-source exam preparation platform",
+    "titleBn": "9Th-Grade AI — ওপেন সোর্স চাকরি প্রস্তুতি প্ল্যাটফর্ম",
+    "type": "open_source_tool",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Other Public Recruitment"
+    ],
+    "url": "https://github.com/9thgradeai/9th-grade-ai-next",
+    "verified": "MIT_code_license",
+    "access": "open_source",
+    "rights": "MIT applies to code; do not assume third-party question content is MIT. Review database/data content and rights before reuse.",
+    "description": "Full-stack reference for syllabus taxonomy, custom exams, question bank, timed mock tests, flashcards, adaptive planner and bilingual AI tutor."
+  },
+  {
+    "id": "bcs-console",
+    "title": "BCS Console — GPL-3.0 BCS preparation platform",
+    "titleBn": "BCS Console — ওপেন সোর্স BCS প্রস্তুতি",
+    "type": "open_source_tool",
+    "exams": [
+      "BCS"
+    ],
+    "url": "https://github.com/SangbitDas/bcs-console",
+    "verified": "GPL-3.0_code_license",
+    "access": "open_source",
+    "rights": "GPL-3.0 applies to code. Question dataset is third-party content; confirm its separate rights before reuse.",
+    "description": "BCS question database integration, custom practice, timed full mock tests, negative marking, mistake bank and subject analytics."
+  },
+  {
+    "id": "job-candidate-suite",
+    "title": "Job Exam Helper — offline Bengali-first PWA",
+    "titleBn": "চাকরি পরীক্ষা সহায়ক — অফলাইন PWA",
+    "type": "open_source_tool",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Primary Teacher",
+      "NTRCA",
+      "Other Public Recruitment"
+    ],
+    "url": "https://github.com/tbahsan/job-candidate-suite",
+    "verified": "MIT_code_license",
+    "access": "open_source",
+    "rights": "MIT code license; keep attribution and review any bundled data terms.",
+    "description": "Offline exam helper with eligibility/age checker, exam scoring, cadre preference, syllabus tracking and circular tools."
+  },
+  {
+    "id": "bcs-prep-open",
+    "title": "BCS Prep: Preliminary",
+    "titleBn": "BCS Prep: Preliminary",
+    "type": "open_source_tool",
+    "exams": [
+      "BCS"
+    ],
+    "url": "https://github.com/AbirHasanPiash/bcs-prep",
+    "verified": "public_source_license_unverified",
+    "access": "public_source",
+    "rights": "Public source repository; no LICENSE file verified in this review. Link only; do not copy code/content without permission.",
+    "description": "BCS prelim dashboard, syllabus topics, notes, timed mocks, flashcards and study planner."
+  },
+  {
+    "id": "bcs-question-dataset",
+    "title": "BCS 10th–50th Question Dataset (rights-restricted)",
+    "titleBn": "BCS ১০ম–৫০তম প্রশ্ন ডেটাসেট (স্বত্ব যাচাই প্রয়োজন)",
+    "type": "question_archive",
+    "exams": [
+      "BCS"
+    ],
+    "url": "https://github.com/SangbitDas/bcs-dataset",
+    "verified": "rights_restricted_dataset",
+    "access": "public_repository",
+    "rights": "IMPORTANT: repository says dataset is NOT MIT; underlying question/explanation/image rights remain with original publishers. Do not bulk import or redistribute without permission/legal clearance.",
+    "description": "Publicly visible structured dataset repository; useful for schema and provenance research only until redistribution rights are confirmed."
   }
 ]

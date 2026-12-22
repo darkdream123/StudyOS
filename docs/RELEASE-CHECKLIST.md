@@ -7,7 +7,7 @@
 - [x] Mistake notebook and Study OS planner handoff added.
 - [x] Timed mock-test grading engine and negative marking added.
 - [x] Spaced-repetition flashcard scheduler added.
-- [ ] Import a curated, independently verified historical question dataset (currently empty; no fake records added).
+- [ ] Import a curated, independently verified historical question dataset. Current starter pack contains 30 original authored-practice MCQs, not historical past-paper questions.
 - [x] Add timed mock-test engine and negative marking; [ ] add richer per-question review/explanations.
 - [x] Add flashcards and SM-2-style spaced repetition scheduling.
 - [ ] Add PDF viewer, bookmarks, highlights and OCR pipeline.

@@ -231,5 +231,109 @@
       "ICT",
       "পদ-সংশ্লিষ্ট বিষয়"
     ]
+  },
+  {
+    "id": "private-bank",
+    "name": "Private Bank & Financial Institutions",
+    "nameBn": "বেসরকারি ব্যাংক ও আর্থিক প্রতিষ্ঠান",
+    "stages": [
+      "Aptitude/MCQ",
+      "Written",
+      "Viva"
+    ],
+    "authority": "Individual banks and financial institutions; Bangladesh Bank is the regulator",
+    "officialUrl": "https://www.bb.org.bd/",
+    "subjects": [
+      "English",
+      "গণিত",
+      "Analytical Ability",
+      "ব্যাংকিং",
+      "সাধারণ জ্ঞান",
+      "ICT"
+    ]
+  },
+  {
+    "id": "defence",
+    "name": "Defence & Armed Forces",
+    "nameBn": "প্রতিরক্ষা ও সশস্ত্র বাহিনী",
+    "stages": [
+      "প্রিলিমিনারি",
+      "লিখিত",
+      "ISSB/শারীরিক",
+      "মেডিকেল",
+      "ভাইভা"
+    ],
+    "authority": "Bangladesh Army, Navy and Air Force",
+    "officialUrl": "https://join.army.mil.bd/",
+    "subjects": [
+      "বাংলা",
+      "English",
+      "গণিত",
+      "সাধারণ জ্ঞান",
+      "মানসিক দক্ষতা",
+      "শারীরিক প্রস্তুতি"
+    ]
+  },
+  {
+    "id": "ict-technical",
+    "name": "ICT & Technical Recruitment",
+    "nameBn": "আইসিটি ও কারিগরি নিয়োগ",
+    "stages": [
+      "MCQ",
+      "লিখিত",
+      "ব্যবহারিক",
+      "ভাইভা"
+    ],
+    "authority": "Bangladesh Computer Council and respective technical authorities",
+    "officialUrl": "https://bcc.gov.bd/",
+    "subjects": [
+      "Computer Science",
+      "Programming",
+      "Networking",
+      "Database",
+      "ICT",
+      "গণিত",
+      "English"
+    ]
+  },
+  {
+    "id": "corporate-ngo",
+    "name": "Corporate, NGO & Development Sector",
+    "nameBn": "কর্পোরেট, এনজিও ও উন্নয়ন সংস্থা",
+    "stages": [
+      "Aptitude",
+      "Written/Case Study",
+      "Interview"
+    ],
+    "authority": "Individual employers and recruitment platforms",
+    "officialUrl": "https://bdjobs.com/",
+    "subjects": [
+      "English",
+      "গণিত",
+      "Analytical Ability",
+      "Communication",
+      "Computer Skills",
+      "General Knowledge"
+    ]
+  },
+  {
+    "id": "university",
+    "name": "Public University & Education Institution Jobs",
+    "nameBn": "পাবলিক বিশ্ববিদ্যালয় ও শিক্ষা প্রতিষ্ঠানের চাকরি",
+    "stages": [
+      "MCQ/Written",
+      "Subject Test",
+      "Viva"
+    ],
+    "authority": "Individual universities and education authorities",
+    "officialUrl": "https://ugc.gov.bd/",
+    "subjects": [
+      "বাংলা",
+      "English",
+      "গণিত",
+      "সাধারণ জ্ঞান",
+      "বিষয়ভিত্তিক জ্ঞান",
+      "ICT"
+    ]
   }
 ]

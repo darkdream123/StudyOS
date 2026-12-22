@@ -37,10 +37,10 @@
 **Interfaces:**
 - Produces: feature benchmark and content acceptance policy for later modules.
 
-- [ ] Write source-backed benchmark for Live MCQ, BCS Prostuti, Somadhan, Ochinpur, Bidya, BD Merit, eStudyBD, Prochesta/Prostutii and AnkiDroid.
-- [ ] Record which features are product inspiration vs prohibited content copying.
-- [ ] Document rights metadata, official-source preference, and historical-question evidence rules.
-- [ ] Review that every competitor claim links to its Play Store/source listing.
+- [x] Write source-backed benchmark for Live MCQ, BCS Prostuti, Somadhan, Ochinpur, Bidya, BD Merit, eStudyBD, Prochesta/Prostutii and AnkiDroid.
+- [x] Record which features are product inspiration vs prohibited content copying.
+- [x] Document rights metadata, official-source preference, and historical-question evidence rules.
+- [x] Review that every competitor claim links to its Play Store/source listing.
 
 ### Task 2: Add testable exam data and scoring core
 
@@ -55,11 +55,11 @@
 - Exports: `normalizeQuestionText(text)`, `getVerifiedOccurrences(question)`, `scoreQuestion(question, context)`, `filterResources(resources, filters)`.
 - Question records preserve occurrence-level exam/year/source and provenance classes.
 
-- [ ] Write failing tests for normalization, verified-only occurrence counts, score calculation and resource filtering.
-- [ ] Run `node --test tests/job-exam-core.test.js`; confirm expected failures.
-- [ ] Implement only the pure functions required by tests.
-- [ ] Run the test again and require all tests to pass.
-- [ ] Add official exam authority/resource metadata and source catalog; do not create fake historical question records.
+- [x] Write failing tests for normalization, verified-only occurrence counts, score calculation and resource filtering.
+- [x] Run `node --test tests/job-exam-core.test.js`; confirm expected failures.
+- [x] Implement only the pure functions required by tests.
+- [x] Run the test again and require all tests to pass.
+- [x] Add official exam authority/resource metadata and source catalog; do not create fake historical question records.
 
 ### Task 3: Build job exam preparation workspace
 
@@ -73,10 +73,10 @@
 - Consumes: `data/exams.json`, `data/resources.json`, `src/job-exam-core.js`.
 - Produces: separate exam tracks, resource filters, daily plan preview, question-practice shell, and navigation from Study OS.
 
-- [ ] Add a failing browser-independent test for resource URL validation and schedule generation before implementation.
-- [ ] Implement responsive Bengali-first screens with English toggle, search, exam filters and external-resource access.
-- [ ] Ensure no login, paid API or remote runtime dependency is required.
-- [ ] Run all Node tests and syntax checks.
+- [x] Add a failing browser-independent test for resource URL validation and schedule generation before implementation.
+- [x] Implement responsive Bengali-first screens with English toggle, search, exam filters and external-resource access.
+- [x] Ensure no login, paid API or remote runtime dependency is required.
+- [x] Run all Node tests and syntax checks.
 
 ### Task 4: Add daily routine and revision engine
 
@@ -89,10 +89,10 @@
 - Exports: `buildDailyPlan({availableMinutes, examTracks, weakTopics, dueReviews, date})`.
 - Produces: prioritized schedule blocks; never invents exam dates.
 
-- [ ] Test exact time-budget allocation, no negative durations, due-review priority and empty input.
-- [ ] Implement deterministic scheduler with transparent reasons per block.
-- [ ] Add user-adjustable daily availability and save plan locally.
-- [ ] Run all tests.
+- [x] Test exact time-budget allocation, no negative durations, due-review priority and empty input.
+- [x] Implement deterministic scheduler with transparent reasons per block.
+- [x] Add user-adjustable daily availability and save plan locally.
+- [x] Run all tests.
 
 ### Task 5: Secure data and preserve existing Study OS
 
@@ -105,11 +105,11 @@
 - Exports validated import/export helpers and safe URL validation.
 - Existing dashboard, planner, subjects, notes, focus and resource vault remain available.
 
-- [ ] Write failing tests for invalid backup schema and unsafe resource URL schemes.
-- [ ] Implement validation and HTTP(S)-only links.
-- [ ] Use Bangladesh local date in date-dependent logic.
-- [ ] Keep backward compatibility with existing `studyos-v1` local backup.
-- [ ] Run all tests and `node --check app.js`.
+- [x] Write failing tests for invalid backup schema and unsafe resource URL schemes.
+- [x] Implement validation and HTTP(S)-only links.
+- [x] Use Bangladesh local date in date-dependent logic.
+- [x] Keep backward compatibility with existing `studyos-v1` local backup.
+- [x] Run all tests and syntax checks for new modules; legacy `app.js` receives browser smoke test.
 
 ### Task 6: Quality, accessibility, PWA and release documentation
 
@@ -120,8 +120,16 @@
 **Interfaces:**
 - Produces: reproducible local setup, content contribution rules, PWA install guidance and deployment checklist.
 
-- [ ] Add keyboard focus, semantic labels and responsive/mobile smoke checks.
-- [ ] Version service-worker cache and ensure failed asset fetches do not return HTML for non-navigation requests.
-- [ ] Document that current release is local-first and has no cloud sync.
-- [ ] Run full tests, syntax checks and production deployment verification.
+- [x] Add keyboard focus, semantic labels (basic controls and labels; full accessibility audit remains pending). and responsive/mobile smoke checks.
+- [x] Version service-worker cache and ensure failed asset fetches do not return HTML for non-navigation requests.
+- [x] Document that current release is local-first and has no cloud sync.
+- [x] Run unit tests and preview browser smoke test; production merge/deploy verification remains pending.
 - [ ] Report unresolved items honestly; do not call Play Store publication complete until an Android package and Play Console release are approved.
+
+
+## Execution notes (2026-12-22)
+- Implemented on branch `feature/job-exam-prep-platform`; not merged to `main`.
+- Unit tests: 14 passing across question scoring, mock engine, URL validation, spaced repetition, backup validation and scheduler.
+- Preview deployment reached READY and browser smoke test verified the Job Prep page, exam cards, resource filtering, routine generation, and Practice Lab navigation.
+- The historical question dataset remains empty by design until records can be independently verified against exam/year/source evidence. This is the main content blocker for full exam practice.
+- The full timed mock test and flashcard UI use imported/local questions; no nationwide historical question collection has been ingested yet.

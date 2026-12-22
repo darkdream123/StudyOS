@@ -447,7 +447,8 @@
     "verified": "third_party_source",
     "access": "public_site",
     "rights": "Third-party publisher content. Link only; do not copy or redistribute without permission.",
-    "description": "The BCS dataset repository inspected during research identifies this as its original source of question records."
+    "description": "The BCS dataset repository inspected during research identifies this as its original source of question records.",
+    "browserAuditStatus": "not_checked"
   },
   {
     "id": "muktoprep",
@@ -465,7 +466,8 @@
     "verified": "third_party_public_site",
     "access": "public_site",
     "rights": "External platform. Verify each material's license before reuse; Study OS links only.",
-    "description": "Free, student-focused exam preparation platform describing a public-domain content curation approach."
+    "description": "Free, student-focused exam preparation platform describing a public-domain content curation approach.",
+    "browserAuditStatus": "not_checked"
   },
   {
     "id": "bb-main",
@@ -484,6 +486,7 @@
     "verified": "official_source",
     "access": "free_public",
     "rights": "Official government central bank portal; recruitment applications may use the separate e-recruitment portal.",
-    "description": "Use the official Bangladesh Bank website for public notices; e-recruitment portal may reject automated browser requests."
+    "description": "Use the official Bangladesh Bank website for public notices; e-recruitment portal may reject automated browser requests.",
+    "browserAuditStatus": "not_checked"
   }
 ]

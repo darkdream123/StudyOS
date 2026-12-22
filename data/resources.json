@@ -1,0 +1,313 @@
+[
+  {
+    "id": "bpsc-prelim-syllabus",
+    "title": "BCS Preliminary Syllabus (official PDF)",
+    "titleBn": "বিসিএস প্রিলিমিনারি সিলেবাস",
+    "type": "official_pdf",
+    "exams": [
+      "BCS"
+    ],
+    "url": "https://bpsc.gov.bd/sites/default/files/files/bpsc.portal.gov.bd/psc_exam/b6ddf086_4358_4af8_af2f_4065f2c9799c/SYLLABUS%20FOR%20BCS%20PRILIMINARY%20TEST.pdf",
+    "verified": "official_source",
+    "description": "Official government syllabus; verify applicable exam circular.",
+    "access": "free_public",
+    "rights": "Official public government source"
+  },
+  {
+    "id": "bpsc-written-syllabus",
+    "title": "BCS Written Syllabus (official PDF)",
+    "titleBn": "বিসিএস লিখিত সিলেবাস",
+    "type": "official_pdf",
+    "exams": [
+      "BCS"
+    ],
+    "url": "https://bpsc.gov.bd/sites/default/files/files/bpsc.portal.gov.bd/forms/93080aa6_ea3f_4dc7_abec_1df60f8b3a11/BCS%20Written%20Syllabus_forms_1030164849.pdf",
+    "verified": "official_source",
+    "description": "Official written syllabus PDF.",
+    "access": "free_public",
+    "rights": "Official public government source"
+  },
+  {
+    "id": "bpsc",
+    "title": "Bangladesh Public Service Commission",
+    "titleBn": "বাংলাদেশ সরকারি কর্ম কমিশন",
+    "type": "official_portal",
+    "exams": [
+      "BCS",
+      "BPSC Non-Cadre"
+    ],
+    "url": "https://bpsc.gov.bd/",
+    "verified": "official_source",
+    "description": "BCS, non-cadre notices, exam information and publications.",
+    "access": "free_public",
+    "rights": "Official public government source"
+  },
+  {
+    "id": "bb",
+    "title": "Bangladesh Bank e-Recruitment",
+    "titleBn": "বাংলাদেশ ব্যাংক ই-রিক্রুটমেন্ট",
+    "type": "official_portal",
+    "exams": [
+      "Bank Recruitment"
+    ],
+    "url": "https://erecruitment.bb.org.bd/",
+    "verified": "official_source",
+    "description": "Bankers' Selection Committee recruitment portal.",
+    "access": "free_public",
+    "rights": "Official public government source"
+  },
+  {
+    "id": "dpe",
+    "title": "Directorate of Primary Education",
+    "titleBn": "প্রাথমিক শিক্ষা অধিদপ্তর",
+    "type": "official_portal",
+    "exams": [
+      "Primary Teacher"
+    ],
+    "url": "https://dpe.gov.bd/",
+    "verified": "official_source",
+    "description": "Primary teacher recruitment notices and official information.",
+    "access": "free_public",
+    "rights": "Official public government source"
+  },
+  {
+    "id": "ntrca",
+    "title": "NTRCA official portal",
+    "titleBn": "এনটিআরসিএ অফিসিয়াল পোর্টাল",
+    "type": "official_portal",
+    "exams": [
+      "NTRCA"
+    ],
+    "url": "https://ntrca.gov.bd/",
+    "verified": "official_source",
+    "description": "Teacher registration and recruitment notices.",
+    "access": "free_public",
+    "rights": "Official public government source"
+  },
+  {
+    "id": "alljobs",
+    "title": "Teletalk All Jobs",
+    "titleBn": "টেলিটক সকল সরকারি চাকরি",
+    "type": "official_portal",
+    "exams": [
+      "Ministry & Directorate",
+      "Other Public Recruitment"
+    ],
+    "url": "https://alljobs.teletalk.com.bd/",
+    "verified": "official_source",
+    "description": "Government recruitment applications and circulars using Teletalk.",
+    "access": "free_public",
+    "rights": "Official public government source"
+  },
+  {
+    "id": "railway",
+    "title": "Bangladesh Railway",
+    "titleBn": "বাংলাদেশ রেলওয়ে",
+    "type": "official_portal",
+    "exams": [
+      "Railway"
+    ],
+    "url": "https://railway.gov.bd/",
+    "verified": "official_source",
+    "description": "Official railway notices and recruitment information.",
+    "access": "free_public",
+    "rights": "Official public government source"
+  },
+  {
+    "id": "police",
+    "title": "Bangladesh Police",
+    "titleBn": "বাংলাদেশ পুলিশ",
+    "type": "official_portal",
+    "exams": [
+      "Police & Law Enforcement"
+    ],
+    "url": "https://www.police.gov.bd/",
+    "verified": "official_source",
+    "description": "Police recruitment and official notices.",
+    "access": "free_public",
+    "rights": "Official public government source"
+  },
+  {
+    "id": "dgnm",
+    "title": "Directorate General of Nursing and Midwifery",
+    "titleBn": "নার্সিং ও মিডওয়াইফারি অধিদপ্তর",
+    "type": "official_portal",
+    "exams": [
+      "Nursing & Health"
+    ],
+    "url": "https://dgnm.gov.bd/",
+    "verified": "official_source",
+    "description": "Nursing recruitment and official notices.",
+    "access": "free_public",
+    "rights": "Official public government source"
+  },
+  {
+    "id": "bjsc",
+    "title": "Bangladesh Judicial Service Commission",
+    "titleBn": "বাংলাদেশ জুডিশিয়াল সার্ভিস কমিশন",
+    "type": "official_portal",
+    "exams": [
+      "Bangladesh Judicial Service"
+    ],
+    "url": "https://bjsc.gov.bd/",
+    "verified": "official_source",
+    "description": "Judicial service recruitment and notices.",
+    "access": "free_public",
+    "rights": "Official public government source"
+  },
+  {
+    "id": "barcouncil",
+    "title": "Bangladesh Bar Council",
+    "titleBn": "বাংলাদেশ বার কাউন্সিল",
+    "type": "official_portal",
+    "exams": [
+      "Bangladesh Bar Council"
+    ],
+    "url": "https://barcouncil.gov.bd/",
+    "verified": "official_source",
+    "description": "Bar Council enrolment notices.",
+    "access": "free_public",
+    "rights": "Official public government source"
+  },
+  {
+    "id": "constitution",
+    "title": "Constitution of Bangladesh (official laws portal)",
+    "titleBn": "বাংলাদেশের সংবিধান",
+    "type": "open_reference",
+    "exams": [
+      "BCS",
+      "BPSC Non-Cadre",
+      "Bangladesh Judicial Service",
+      "Bangladesh Bar Council"
+    ],
+    "url": "https://bdlaws.minlaw.gov.bd/act-367.html",
+    "verified": "official_source",
+    "description": "Official public law text.",
+    "access": "free_public",
+    "rights": "Official public government source"
+  },
+  {
+    "id": "owlprep",
+    "title": "OwlPrep Previous Papers",
+    "titleBn": "OwlPrep বিগত প্রশ্নপত্র",
+    "type": "question_archive",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Primary Teacher",
+      "NTRCA",
+      "Railway",
+      "Other Public Recruitment"
+    ],
+    "url": "https://growwithowl.com/papers",
+    "verified": "secondary_source",
+    "description": "Exam-wise archive; verify individual paper year and source.",
+    "access": "public_site",
+    "rights": "Third-party content; use source site and respect its rights."
+  },
+  {
+    "id": "somadhan",
+    "title": "Somadhan Job Question Bank",
+    "titleBn": "সমাধান চাকরির প্রশ্নব্যাংক",
+    "type": "question_bank",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Primary Teacher",
+      "NTRCA",
+      "BPSC Non-Cadre",
+      "Other Public Recruitment"
+    ],
+    "url": "https://somadhan.app/job-question-bank",
+    "verified": "secondary_source",
+    "description": "Third-party question bank; do not bulk-copy without permission.",
+    "access": "public_site",
+    "rights": "Third-party content; use source site and respect its rights."
+  },
+  {
+    "id": "bdgj",
+    "title": "BD Government Jobs — free preparation resources",
+    "titleBn": "বিডি গভর্নমেন্ট জবস",
+    "type": "study_resources",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Primary Teacher",
+      "NTRCA",
+      "Other Public Recruitment"
+    ],
+    "url": "https://bdgovernmentjobs.com/en/prep/",
+    "verified": "secondary_source",
+    "description": "Public study resource directory.",
+    "access": "public_site",
+    "rights": "Third-party content; use source site and respect its rights."
+  },
+  {
+    "id": "questionarchive",
+    "title": "Question Archive",
+    "titleBn": "কোয়েশ্চন আর্কাইভ",
+    "type": "question_archive",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Other Public Recruitment"
+    ],
+    "url": "https://www.questionarchive.com/exams",
+    "verified": "secondary_source",
+    "description": "Exam-wise archive; verify each record and answer.",
+    "access": "public_site",
+    "rights": "Third-party content; use source site and respect its rights."
+  },
+  {
+    "id": "preliquest",
+    "title": "PreliQuest",
+    "titleBn": "প্রিলিকোয়েস্ট",
+    "type": "question_bank",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Primary Teacher",
+      "NTRCA",
+      "Other Public Recruitment"
+    ],
+    "url": "https://preliquest.com/",
+    "verified": "secondary_source",
+    "description": "Competitive exam preparation resources.",
+    "access": "public_site",
+    "rights": "Third-party content; use source site and respect its rights."
+  },
+  {
+    "id": "biddabari",
+    "title": "Biddabari question bank resources",
+    "titleBn": "বিদ্যাবাড়ি প্রশ্নব্যাংক",
+    "type": "question_bank",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Primary Teacher",
+      "Other Public Recruitment"
+    ],
+    "url": "https://biddabari.com/",
+    "verified": "secondary_source",
+    "description": "Third-party publisher; check rights and access.",
+    "access": "public_site",
+    "rights": "Third-party content; use source site and respect its rights."
+  },
+  {
+    "id": "anki",
+    "title": "AnkiDroid open-source spaced repetition",
+    "titleBn": "AnkiDroid ওপেন সোর্স রিভিশন",
+    "type": "open_source_tool",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Primary Teacher",
+      "NTRCA"
+    ],
+    "url": "https://github.com/ankidroid/Anki-Android",
+    "verified": "official_project",
+    "description": "GPL-3.0 project; linked only, not embedded.",
+    "access": "open_source",
+    "rights": "Open-source project; respect GPL-3.0"
+  }
+]

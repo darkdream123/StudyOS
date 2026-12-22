@@ -1,0 +1,44 @@
+{
+  "plan_id": "bd-job-exam-daily-4h",
+  "title": "বাংলাদেশ চাকরি পরীক্ষা — দৈনিক ৪ ঘণ্টা",
+  "total_minutes": 240,
+  "schedule": [
+    {
+      "subject": "বাংলা",
+      "minutes": 30,
+      "activity": "ব্যাকরণ, সাহিত্য ও বিগত প্রশ্ন"
+    },
+    {
+      "subject": "English",
+      "minutes": 40,
+      "activity": "Grammar, vocabulary ও reading"
+    },
+    {
+      "subject": "গণিত",
+      "minutes": 45,
+      "activity": "২০ মিনিট টপিক শেখা + ২৫ মিনিট MCQ; বর্তমান রিসোর্সের টপিকগুলো ঘুরিয়ে অনুশীলন"
+    },
+    {
+      "subject": "সাধারণ জ্ঞান",
+      "minutes": 30,
+      "activity": "বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি"
+    },
+    {
+      "subject": "ICT ও বিজ্ঞান",
+      "minutes": 25,
+      "activity": "ধারণা ও MCQ"
+    },
+    {
+      "subject": "বিগত বছরের প্রশ্ন",
+      "minutes": 30,
+      "activity": "BCS/ব্যাংক/প্রাথমিক/NTRCA/নন-ক্যাডার থেকে উৎস-চিহ্নিত প্রশ্ন"
+    },
+    {
+      "subject": "Revision",
+      "minutes": 20,
+      "activity": "ভুল প্রশ্ন, due flashcards ও high-priority topic"
+    }
+  ],
+  "resource_link": "../resources/facebook/rasel-sir-dgss-math-suggestion.json",
+  "rule": "Social media suggestions are practice material only. Promote to verified/repeated/high-priority status only after matching an authentic past-paper source with exam name and year."
+}

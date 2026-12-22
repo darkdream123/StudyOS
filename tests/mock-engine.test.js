@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import{buildMockTest,gradeMockTest}from'../src/mock-engine.js';
+test('builds mock tests from eligible MCQs and respects count',()=>{const rows=[1,2,3].map(n=>({id:String(n),type:'mcq',options:['A','B'],answer:'A',exam:'BCS'}));const m=buildMockTest(rows,{count:2,exam:'BCS',random:()=>0});assert.equal(m.length,2);assert.ok(m.every(q=>q.type==='mcq'))});
+test('grades correct, wrong and unanswered responses with negative marking',()=>{const q=[{id:'1',answer:'A'},{id:'2',answer:'B'},{id:'3',answer:'C'}],r=gradeMockTest(q,{'1':'A','2':'X'},{marksPerQuestion:1,negativeMark:.25});assert.equal(r.correct,1);assert.equal(r.wrong,1);assert.equal(r.unanswered,1);assert.equal(r.score,.75)});

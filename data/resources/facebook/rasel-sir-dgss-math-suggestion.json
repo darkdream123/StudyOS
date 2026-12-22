@@ -1,0 +1,350 @@
+{
+  "schema_version": "1.0.0",
+  "collection_id": "fb-rasel-sir-dgss-math-suggestion-2026-12",
+  "title": "সমাজসেবা ফাইনাল সাজেশন — গণিত",
+  "page": {
+    "name": "রাসেল স্যার",
+    "url": "https://www.facebook.com/people/%E0%A6%B0%E0%A6%BE%E0%A6%B8%E0%A7%87%E0%A6%B2-%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0/61569474368875/"
+  },
+  "source_post": "https://www.facebook.com/61569474368875/posts/122205982664649145/",
+  "source_post_text": "সমাজসেবা ফাইনাল সাজেশন — বিষয়: গণিত। সকল বিষয় পেতে পেইজটি ফলো করুন।",
+  "source_time_at_inspection": "Displayed as approximately 15 hours ago; exact publication timestamp not independently confirmed.",
+  "target_exam": "সমাজসেবা অধিদপ্তর নিয়োগ পরীক্ষা",
+  "subject": "গণিত",
+  "resource_type": "Facebook image-post suggestion",
+  "source_reliability": "Unverified coaching suggestion; not an official question paper and not evidence of prediction accuracy.",
+  "image_count": 5,
+  "image_references": [
+    {
+      "order": 1,
+      "facebook_photo": "https://www.facebook.com/photo/?fbid=122205976874649145&set=pcb.122205982664649145",
+      "purpose": "Promotional cover; excluded from question bank"
+    },
+    {
+      "order": 2,
+      "facebook_photo": "https://www.facebook.com/photo/?fbid=122205976892649145&set=pcb.122205982664649145",
+      "purpose": "Topic list"
+    },
+    {
+      "order": 3,
+      "facebook_photo": "https://www.facebook.com/photo/?fbid=122205976940649145&set=pcb.122205982664649145",
+      "purpose": "Questions 1–7"
+    },
+    {
+      "order": 4,
+      "facebook_photo": "https://www.facebook.com/photo/?fbid=122205977120649145&set=pcb.122205982664649145",
+      "purpose": "Questions 8–15"
+    },
+    {
+      "order": 5,
+      "facebook_photo": "https://www.facebook.com/photo/?fbid=122205977222649145&set=pcb.122205982664649145",
+      "purpose": "Questions 17–22; numbering/legibility issues"
+    }
+  ],
+  "topics": [
+    "বাস্তব সংখ্যা",
+    "শতকরা",
+    "সুদ-কষা",
+    "অনুপাত-সমানুপাত",
+    "ঐকিক নিয়ম",
+    "লাভ-ক্ষতি",
+    "সূচক ও লগারিদম",
+    "রেখা, কোণ ও ত্রিভুজ",
+    "ক্ষেত্রফল ও বৃত্ত",
+    "চতুর্ভুজ"
+  ],
+  "questions": [
+    {
+      "number": "01",
+      "text": "একটি আয়তক্ষেত্রের দৈর্ঘ্য ১৫ মি. এবং প্রস্থ ১০ মি. হলে ক্ষেত্রফল কত?",
+      "options": [
+        "৩৫√৫",
+        "৪০√৫",
+        "৪৫√৫",
+        "৫০√৫"
+      ],
+      "topic": "ক্ষেত্রফল",
+      "answer_status": "needs_review",
+      "note": "প্রশ্নের প্রদত্ত মাত্রা অনুযায়ী ক্ষেত্রফল ১৫০ বর্গমিটার; দৃশ্যমান বিকল্পগুলোর সঙ্গে মেলে না।"
+    },
+    {
+      "number": "02",
+      "text": "১৩ সে.মি. ব্যাসার্ধের বৃত্তে কেন্দ্র থেকে জ্যা-এর উপর লম্ব দূরত্ব কত? (চিত্র/জ্যার দৈর্ঘ্য অস্পষ্ট)",
+      "options": [
+        "৩",
+        "৪",
+        "৫",
+        "৬"
+      ],
+      "topic": "বৃত্ত",
+      "answer_status": "needs_review",
+      "note": "প্রদত্ত transcription-এ জ্যার অর্ধেক ১২ ধরা হয়েছে; মূল প্রশ্নের ভাষা/চিত্র যাচাই প্রয়োজন।"
+    },
+    {
+      "number": "03",
+      "text": "সমান্তর/গাণিতিক ধারার ১৫তম পদ নির্ণয় সংক্রান্ত প্রশ্ন (মূল বাক্য অস্পষ্ট)।",
+      "options": [
+        "১৪০",
+        "১৪২",
+        "১৪৮",
+        "১৫০"
+      ],
+      "topic": "ধারা",
+      "answer_status": "needs_review"
+    },
+    {
+      "number": "04",
+      "text": "গুণ/গুণফল-সংক্রান্ত প্রশ্ন; মূল বাক্য পাঠোদ্ধার করা যায়নি।",
+      "options": [
+        "৯০",
+        "২১০",
+        "১৮০",
+        "৩৮০"
+      ],
+      "topic": "পাটিগণিত",
+      "answer_status": "needs_review"
+    },
+    {
+      "number": "05",
+      "text": "৫২০ টাকা করে ৪টি কলম কিনে ৩টি কলম বিক্রি করলে কত লাভ হবে? (মূল বাক্যে একক/বিক্রয়মূল্য অস্পষ্ট)",
+      "options": [
+        "৪২",
+        "৪২",
+        "৪২",
+        "৩০৫"
+      ],
+      "topic": "লাভ-ক্ষতি",
+      "answer_status": "needs_review",
+      "note": "মূল প্রশ্ন/বিকল্পে OCR বা মুদ্রণভুল থাকার সম্ভাবনা।"
+    },
+    {
+      "number": "06",
+      "text": "কোনো পণ্যের ২০% বৃদ্ধি হলে বিক্রয়/কমিশন-সংক্রান্ত আয় কত শতাংশ বৃদ্ধি পাবে? (বাক্য অস্পষ্ট)",
+      "options": [
+        "২৫%",
+        "২০%",
+        "২২%",
+        "২৮%"
+      ],
+      "topic": "শতকরা",
+      "answer_status": "needs_review"
+    },
+    {
+      "number": "07",
+      "text": "১২টি কলম থেকে ৫টি কলম কত উপায়ে বাছাই করা যায়?",
+      "options": [
+        "২৫২",
+        "৭৯২",
+        "১২০",
+        "১২০"
+      ],
+      "topic": "সমাবেশ",
+      "answer_status": "answer_computed",
+      "answer": "৭৯২",
+      "explanation": "12C5 = 792"
+    },
+    {
+      "number": "08",
+      "text": "নিচের কোন ভগ্নাংশটি বৃহত্তর?",
+      "options": [
+        "৩/৫",
+        "৩৩/৫৫",
+        "৩৮/৫৮",
+        "৩/১০"
+      ],
+      "topic": "ভগ্নাংশ",
+      "answer_status": "answer_computed",
+      "answer": "৩৮/৫৮",
+      "note": "৩/৫ ও ৩৩/৫৫ সমান; ৩৮/৫৮ প্রায় ০.৬৫৫, তাই এটি বড়।"
+    },
+    {
+      "number": "09",
+      "text": "১৮০ টাকার টিকিট মূল্যের ১০% ফি মওকুফ করা হলো। প্রাপ্তি কত?",
+      "options": [
+        "১৯৪",
+        "২০০",
+        "২১০",
+        "১৬২"
+      ],
+      "topic": "শতকরা",
+      "answer_status": "needs_review",
+      "note": "১০% মওকুফ ধরে নিট মূল্য ১৬২ টাকা; প্রশ্নের 'প্রাপ্তি' শব্দটি যাচাই প্রয়োজন।"
+    },
+    {
+      "number": "10",
+      "text": "নিচের কোনটি মৌলিক সংখ্যা?",
+      "options": [
+        "৩৮৫",
+        "৮৯",
+        "১৬৯",
+        "৩৩"
+      ],
+      "topic": "মৌলিক সংখ্যা",
+      "answer_status": "answer_computed",
+      "answer": "৮৯"
+    },
+    {
+      "number": "11",
+      "text": "দুইটি সংখ্যার অনুপাত ৭:৪। গসাগু ০.১৪০ হলে লসাগু কত?",
+      "options": [
+        "৭",
+        "৪",
+        "১২",
+        "৬"
+      ],
+      "topic": "অনুপাত ও লসাগু",
+      "answer_status": "needs_review",
+      "note": "গসাগু ০.১৪০ অস্বাভাবিক; মূল প্রশ্নের দশমিক/সংখ্যা যাচাই প্রয়োজন।"
+    },
+    {
+      "number": "12",
+      "text": "একটি আয়তক্ষেত্রের দৈর্ঘ্য ১৮ সে.মি. ও প্রস্থ ১০ সে.মি.; দৈর্ঘ্য ২৫ সে.মি. করা হলে ক্ষেত্রফল কত?",
+      "options": [
+        "৭.১",
+        "৭.২",
+        "৭.৩",
+        "৭"
+      ],
+      "topic": "ক্ষেত্রফল",
+      "answer_status": "needs_review",
+      "note": "প্রস্থ অপরিবর্তিত ধরলে ক্ষেত্রফল ২৫০ বর্গসে.মি.; প্রদত্ত বিকল্প মেলে না।"
+    },
+    {
+      "number": "13",
+      "text": "125 × (√5)^(2x) = 1 হলে x কত? (ছবির প্রকাশটি পুনরায় যাচাই প্রয়োজন)",
+      "options": [
+        "-3",
+        "-7",
+        "7",
+        "9"
+      ],
+      "topic": "সূচক",
+      "answer_status": "needs_review",
+      "note": "ট্রান্সক্রিপশনে 5^(3+5x)=1 ধরে x=-3/5 আসে, যা দৃশ্যমান বিকল্পে নেই; মূল notation ভুল পড়া হয়ে থাকতে পারে।"
+    },
+    {
+      "number": "14",
+      "text": "0.8 × 0.02 × 0.01 = কত?",
+      "options": [
+        "0.00016",
+        "0.000016",
+        "0.0000016",
+        "0.00000016"
+      ],
+      "topic": "দশমিক",
+      "answer_status": "answer_computed",
+      "answer": "0.00016"
+    },
+    {
+      "number": "15",
+      "text": "সমবায় সমিতির কর্মী, গ্রাহক, সদস্য ও পদাধিকারীর মোট সংখ্যা নিয়ে প্রশ্ন; মূল বাক্য অস্পষ্ট।",
+      "options": [
+        "২",
+        "৪",
+        "১০",
+        "১২"
+      ],
+      "topic": "সেট/গণনা",
+      "answer_status": "needs_review"
+    },
+    {
+      "number": "17",
+      "text": "x = √3 + √2 হলে x² + 1/x² এর মান কত?",
+      "options": [
+        "৩√৩",
+        "১৮√৩",
+        "১২√৩",
+        "৮"
+      ],
+      "topic": "সার্ড/বীজগণিত",
+      "answer_status": "needs_review",
+      "note": "গণনায় x²+1/x² = 10; দৃশ্যমান বিকল্পে 10 নেই।"
+    },
+    {
+      "number": "18a",
+      "text": "একটি সমবাহু ত্রিভুজের বাহু a হলে ক্ষেত্রফল কত?",
+      "options": [
+        "√3/4 a²",
+        "2/3 a²",
+        "√3/2 a²",
+        "√3/4 a²"
+      ],
+      "topic": "ত্রিভুজ",
+      "answer_status": "answer_computed",
+      "answer": "√3/4 a²"
+    },
+    {
+      "number": "18b",
+      "text": "log₃ x = -2 হলে x কত?",
+      "options": [
+        "২",
+        "√২",
+        "২√২",
+        "৪"
+      ],
+      "topic": "লগারিদম",
+      "answer_status": "needs_review",
+      "note": "গাণিতিকভাবে x = 1/9; দৃশ্যমান বিকল্পে নেই এবং OCR/প্রশ্নপাঠে অসঙ্গতি আছে।"
+    },
+    {
+      "number": "19",
+      "text": "একটি কোণ তার পূরক কোণের অর্ধেক হলে কোণটির মান কত?",
+      "options": [
+        "৬০°",
+        "৪৫°",
+        "৩০°",
+        "২৫°"
+      ],
+      "topic": "কোণ",
+      "answer_status": "answer_computed",
+      "answer": "৩০°"
+    },
+    {
+      "number": "20",
+      "text": "দুটি সংখ্যার অনুপাত ২:৩ এবং গসাগু ৪ হলে বৃহত্তর সংখ্যা কত?",
+      "options": [
+        "৬",
+        "১২",
+        "৮",
+        "১৮"
+      ],
+      "topic": "অনুপাত ও গসাগু",
+      "answer_status": "answer_computed",
+      "answer": "১২"
+    },
+    {
+      "number": "21",
+      "text": "১০০ টাকায় ১০টি ডিম কিনে প্রতিটি ১০০ টাকায় বিক্রি করলে শতকরা লাভ কত?",
+      "options": [
+        "১৬%",
+        "২০%",
+        "২৫%",
+        "২৮%"
+      ],
+      "topic": "লাভ-ক্ষতি",
+      "answer_status": "needs_review",
+      "note": "বাক্যটি আক্ষরিকভাবে ধরলে লাভ ৯০০%; বিক্রয়মূল্যের একক/শব্দ OCR ভুল হতে পারে।"
+    },
+    {
+      "number": "22",
+      "text": "log₃ √3 / B1 = কত? (শেষ অংশ অস্পষ্ট)",
+      "options": [],
+      "topic": "লগারিদম",
+      "answer_status": "unreadable"
+    }
+  ],
+  "extraction_notes": [
+    "Question 16 was not visible in the transcribed image sequence.",
+    "Several source lines/options are unclear or internally inconsistent; do not present them as verified exam questions.",
+    "The post itself has no direct PDF download link.",
+    "A Google Drive URL was noticed in a comment on a different post by the same Page; it was not attributed to this mathematics post and has not been imported."
+  ],
+  "pdf_status": "No direct PDF link found on this post.",
+  "verification": {
+    "exam_year_provenance": "not_provided",
+    "official_previous_question": false,
+    "prediction_claim": false,
+    "reviewed_by_human": false,
+    "status": "partially_transcribed_needs_review"
+  }
+}

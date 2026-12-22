@@ -145,3 +145,9 @@
 - Added 30 original MCQs across Bangla, English, Mathematics, Bangladesh Affairs, ICT and Science.
 - Every item is explicitly marked `authored_practice`, has zero historical occurrences, and is marked `needs_review` pending educator review.
 - Each item includes an educational reference link. These are starter practice questions, not reconstructed or claimed past papers.
+
+
+## First-run question seed fix (2026-12-22)
+- Fixed a missing `data/questions.json` fetch in the Job Prep initializer that had left the UI at 0 questions despite the starter pack being present in the repository.
+- Added a one-time seed helper shared by Job Prep and Practice Lab; it preserves existing user questions and does not re-seed after a user intentionally clears a previously seeded bank.
+- Added three regression tests for first-run seeding, existing-data preservation and cleared-bank behavior.

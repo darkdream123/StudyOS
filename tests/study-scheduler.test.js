@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import{buildDailyPlan}from'../src/study-scheduler.js';
+test('allocates exactly the available minutes',()=>{const p=buildDailyPlan({availableMinutes:120,examTracks:['BCS'],weakTopics:['Math'],dueReviews:2,date:'2026-12-23'});assert.equal(p.reduce((s,x)=>s+x.minutes,0),120);assert.ok(p.some(x=>x.kind==='revision'));assert.ok(p.some(x=>x.topic==='Math'))});
+test('returns no negative durations for invalid availability',()=>assert.deepEqual(buildDailyPlan({availableMinutes:-10}),[]));
+test('prioritizes due revision before mock practice',()=>{const p=buildDailyPlan({availableMinutes:120,examTracks:['Bank'],dueReviews:10});assert.equal(p[0].kind,'revision')});

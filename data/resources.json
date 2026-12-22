@@ -488,5 +488,128 @@
     "rights": "Official government central bank portal; recruitment applications may use the separate e-recruitment portal.",
     "description": "Use the official Bangladesh Bank website for public notices; e-recruitment portal may reject automated browser requests.",
     "browserAuditStatus": "not_checked"
+  },
+  {
+    "id": "army-recruitment",
+    "title": "Join Bangladesh Army",
+    "titleBn": "বাংলাদেশ সেনাবাহিনীতে যোগ দিন",
+    "type": "official_portal",
+    "exams": [
+      "Defence & Armed Forces"
+    ],
+    "subjects": [
+      "নিয়োগ",
+      "সিলেবাস",
+      "পরীক্ষার সময়সূচি"
+    ],
+    "url": "https://join.army.mil.bd/",
+    "verified": "official_source",
+    "access": "free_public",
+    "rights": "Official Bangladesh Army recruitment portal; notices and requirements vary by course.",
+    "description": "Official officer recruitment portal. Soldier recruitment may use a separate Teletalk portal.",
+    "browserAuditStatus": "not_checked"
+  },
+  {
+    "id": "navy-recruitment",
+    "title": "Join Bangladesh Navy",
+    "titleBn": "বাংলাদেশ নৌবাহিনীতে যোগ দিন",
+    "type": "official_portal",
+    "exams": [
+      "Defence & Armed Forces"
+    ],
+    "subjects": [
+      "Officer",
+      "Sailor",
+      "Civilian"
+    ],
+    "url": "https://www.joinnavy.navy.mil.bd/",
+    "verified": "official_source",
+    "access": "free_public",
+    "rights": "Official Bangladesh Navy recruitment portal.",
+    "description": "Officer, sailor and civilian entry routes and current recruitment notices.",
+    "browserAuditStatus": "not_checked"
+  },
+  {
+    "id": "airforce-recruitment",
+    "title": "Bangladesh Air Force Recruitment",
+    "titleBn": "বাংলাদেশ বিমান বাহিনী নিয়োগ",
+    "type": "official_portal",
+    "exams": [
+      "Defence & Armed Forces"
+    ],
+    "subjects": [
+      "Officer",
+      "Airmen",
+      "MODC"
+    ],
+    "url": "https://joinairforce.baf.mil.bd/index.php/",
+    "verified": "official_source",
+    "access": "free_public",
+    "rights": "Official Bangladesh Air Force recruitment portal.",
+    "description": "Recruitment circulars, written tests, physical/medical and exam schedules.",
+    "browserAuditStatus": "not_checked"
+  },
+  {
+    "id": "bcc",
+    "title": "Bangladesh Computer Council",
+    "titleBn": "বাংলাদেশ কম্পিউটার কাউন্সিল",
+    "type": "official_portal",
+    "exams": [
+      "ICT & Technical Recruitment"
+    ],
+    "subjects": [
+      "ICT",
+      "প্রযুক্তি",
+      "নিয়োগ"
+    ],
+    "url": "https://bcc.gov.bd/",
+    "verified": "official_source",
+    "access": "free_public",
+    "rights": "Official government organization portal; recruitment notices may be published separately.",
+    "description": "Official BCC portal for ICT-sector public information and notices.",
+    "browserAuditStatus": "not_checked"
+  },
+  {
+    "id": "ugc",
+    "title": "University Grants Commission Bangladesh",
+    "titleBn": "বাংলাদেশ বিশ্ববিদ্যালয় মঞ্জুরী কমিশন",
+    "type": "official_portal",
+    "exams": [
+      "Public University & Education Institution Jobs"
+    ],
+    "subjects": [
+      "বিশ্ববিদ্যালয়",
+      "শিক্ষা",
+      "নিয়োগ"
+    ],
+    "url": "https://ugc.gov.bd/",
+    "verified": "official_source",
+    "access": "free_public",
+    "rights": "Official UGC portal; universities publish their own recruitment circulars.",
+    "description": "Official higher-education regulator portal; check individual university websites for vacancies.",
+    "browserAuditStatus": "not_checked"
+  },
+  {
+    "id": "bdjobs",
+    "title": "Bdjobs — private and corporate recruitment",
+    "titleBn": "বিডিজবস — বেসরকারি ও কর্পোরেট নিয়োগ",
+    "type": "job_portal",
+    "exams": [
+      "Private Bank & Financial Institutions",
+      "Corporate, NGO & Development Sector",
+      "Public University & Education Institution Jobs"
+    ],
+    "subjects": [
+      "Aptitude",
+      "English",
+      "Interview",
+      "চাকরির বিজ্ঞপ্তি"
+    ],
+    "url": "https://bdjobs.com/",
+    "verified": "third_party_public_site",
+    "access": "public_site",
+    "rights": "Third-party job portal. Use as a discovery source; confirm vacancies on the employer's own website.",
+    "description": "Private-sector job discovery and recruitment listings; not a government authority.",
+    "browserAuditStatus": "not_checked"
   }
 ]

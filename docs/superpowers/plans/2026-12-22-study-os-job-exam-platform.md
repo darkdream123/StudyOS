@@ -133,3 +133,9 @@
 - Preview deployment reached READY and browser smoke test verified the Job Prep page, exam cards, resource filtering, routine generation, and Practice Lab navigation.
 - The historical question dataset remains empty by design until records can be independently verified against exam/year/source evidence. This is the main content blocker for full exam practice.
 - The full timed mock test and flashcard UI use imported/local questions; no nationwide historical question collection has been ingested yet.
+
+
+## Scope extension (2026-12-22)
+- Expanded the catalog from 12 to 17 tracks: private banks/financial institutions, defence/armed forces, ICT/technical recruitment, corporate/NGO/development sector, and public university/education institution jobs.
+- Added Army, Navy, Air Force, BCC, UGC and Bdjobs resources. Their browser audit status is explicitly `not_checked` until individually verified.
+- Current resource catalog: 35 unique links.

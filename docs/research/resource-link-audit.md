@@ -12,8 +12,8 @@ A read-only browser audit checked the **37 unique resource cards** in the latest
 
 ## Latest UI smoke test
 - Exactly 17 exam tracks were visible, including private bank, defence, ICT/technical, corporate/NGO and university recruitment.
-- Exactly 35 unique resource cards were visible.
-- New Army, Navy, Air Force, BCC, UGC and Bdjobs cards display "not checked" status accurately.
+- Exactly 37 unique resource cards were visible.
+- New Army, Navy, Air Force, BCC, UGC, Bdjobs, British Council Grammar and Khan Academy Arithmetic cards display "not checked" status accurately.
 - No visible runtime errors were observed.
 
 ## Follow-up handling

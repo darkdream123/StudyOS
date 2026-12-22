@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import{seedQuestionState}from'../src/question-seed.js';
+test('seeds starter pack only on first empty local install',()=>{const r=seedQuestionState({questions:[]},[{id:'starter-1'}]);assert.deepEqual(r.questions,[{id:'starter-1'}]);assert.equal(r.starterPackSeeded,true)});
+test('preserves learner questions instead of overwriting',()=>{const existing=[{id:'my-question'}],r=seedQuestionState({questions:existing},[{id:'starter-1'}]);assert.deepEqual(r.questions,existing)});
+test('does not re-seed after user clears a seeded bank',()=>{const r=seedQuestionState({questions:[],starterPackSeeded:true},[{id:'starter-1'}]);assert.deepEqual(r.questions,[])});

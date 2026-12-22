@@ -1,0 +1,127 @@
+# Study OS Job Exam Platform Implementation Plan
+
+> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+
+**Goal:** Deliver a mobile-first, Bengali-first, free/open-source Bangladesh job-exam preparation PWA built on the existing Study OS static app.
+
+**Architecture:** Keep the zero-dependency HTML/CSS/JavaScript app and add isolated Job Exam modules with versioned, source-attributed JSON datasets. Learner data remains local-first with safe import/export; external PDFs and books are linked with rights metadata, not copied.
+
+**Tech Stack:** HTML5, CSS, vanilla JavaScript, JSON, Node built-in test runner, Vercel static hosting.
+
+**Spec:** `docs/superpowers/specs/2026-12-22-study-os-job-exam-design.md`
+
+## Global Constraints
+- Core functionality must not require paid APIs, accounts, ads or subscriptions.
+- Public historical questions require inspectable exam/year/source evidence.
+- Never fabricate answer keys, occurrence counts or prediction confidence.
+- Do not scrape behind logins/paywalls or rehost copyrighted books/courses.
+- External links must be HTTP(S) only.
+- Preserve existing Study OS modules and local JSON backup compatibility where possible.
+- All learner-specific state stays in the browser in this release.
+
+## Review Focus
+- Malformed/imported JSON and older backup versions must not crash or silently erase data.
+- URLs using javascript:, data: or other unsafe schemes must never be rendered as clickable resources.
+- Bangladesh local date must be used for daily plan and exam countdown.
+- Questions without verified exam/year/source must never count as historical repetitions.
+- Mobile screens and offline-first usage must remain usable with a slow connection.
+
+---
+
+### Task 1: Document competitor research and data rights
+
+**Files:**
+- Create: `docs/research/bangladesh-job-prep-app-landscape.md`
+- Create: `docs/research/content-rights-and-sourcing.md`
+
+**Interfaces:**
+- Produces: feature benchmark and content acceptance policy for later modules.
+
+- [ ] Write source-backed benchmark for Live MCQ, BCS Prostuti, Somadhan, Ochinpur, Bidya, BD Merit, eStudyBD, Prochesta/Prostutii and AnkiDroid.
+- [ ] Record which features are product inspiration vs prohibited content copying.
+- [ ] Document rights metadata, official-source preference, and historical-question evidence rules.
+- [ ] Review that every competitor claim links to its Play Store/source listing.
+
+### Task 2: Add testable exam data and scoring core
+
+**Files:**
+- Create: `data/exams.json`
+- Create: `data/resources.json`
+- Create: `data/questions.schema.json`
+- Create: `src/job-exam-core.js`
+- Create: `tests/job-exam-core.test.js`
+
+**Interfaces:**
+- Exports: `normalizeQuestionText(text)`, `getVerifiedOccurrences(question)`, `scoreQuestion(question, context)`, `filterResources(resources, filters)`.
+- Question records preserve occurrence-level exam/year/source and provenance classes.
+
+- [ ] Write failing tests for normalization, verified-only occurrence counts, score calculation and resource filtering.
+- [ ] Run `node --test tests/job-exam-core.test.js`; confirm expected failures.
+- [ ] Implement only the pure functions required by tests.
+- [ ] Run the test again and require all tests to pass.
+- [ ] Add official exam authority/resource metadata and source catalog; do not create fake historical question records.
+
+### Task 3: Build job exam preparation workspace
+
+**Files:**
+- Create: `job-prep.html`
+- Create: `job-prep.css`
+- Create: `job-prep.js`
+- Modify: `index.html`
+
+**Interfaces:**
+- Consumes: `data/exams.json`, `data/resources.json`, `src/job-exam-core.js`.
+- Produces: separate exam tracks, resource filters, daily plan preview, question-practice shell, and navigation from Study OS.
+
+- [ ] Add a failing browser-independent test for resource URL validation and schedule generation before implementation.
+- [ ] Implement responsive Bengali-first screens with English toggle, search, exam filters and external-resource access.
+- [ ] Ensure no login, paid API or remote runtime dependency is required.
+- [ ] Run all Node tests and syntax checks.
+
+### Task 4: Add daily routine and revision engine
+
+**Files:**
+- Create: `src/study-scheduler.js`
+- Create: `tests/study-scheduler.test.js`
+- Modify: `job-prep.js`
+
+**Interfaces:**
+- Exports: `buildDailyPlan({availableMinutes, examTracks, weakTopics, dueReviews, date})`.
+- Produces: prioritized schedule blocks; never invents exam dates.
+
+- [ ] Test exact time-budget allocation, no negative durations, due-review priority and empty input.
+- [ ] Implement deterministic scheduler with transparent reasons per block.
+- [ ] Add user-adjustable daily availability and save plan locally.
+- [ ] Run all tests.
+
+### Task 5: Secure data and preserve existing Study OS
+
+**Files:**
+- Modify: `app.js`
+- Create: `src/storage.js`
+- Create: `tests/storage.test.js`
+
+**Interfaces:**
+- Exports validated import/export helpers and safe URL validation.
+- Existing dashboard, planner, subjects, notes, focus and resource vault remain available.
+
+- [ ] Write failing tests for invalid backup schema and unsafe resource URL schemes.
+- [ ] Implement validation and HTTP(S)-only links.
+- [ ] Use Bangladesh local date in date-dependent logic.
+- [ ] Keep backward compatibility with existing `studyos-v1` local backup.
+- [ ] Run all tests and `node --check app.js`.
+
+### Task 6: Quality, accessibility, PWA and release documentation
+
+**Files:**
+- Modify: `README.md`, `manifest.webmanifest`, `sw.js`, `LICENSE`
+- Create: `CONTRIBUTING.md`, `PRIVACY.md`, `docs/RELEASE-CHECKLIST.md`
+
+**Interfaces:**
+- Produces: reproducible local setup, content contribution rules, PWA install guidance and deployment checklist.
+
+- [ ] Add keyboard focus, semantic labels and responsive/mobile smoke checks.
+- [ ] Version service-worker cache and ensure failed asset fetches do not return HTML for non-navigation requests.
+- [ ] Document that current release is local-first and has no cloud sync.
+- [ ] Run full tests, syntax checks and production deployment verification.
+- [ ] Report unresolved items honestly; do not call Play Store publication complete until an Android package and Play Console release are approved.

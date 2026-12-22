@@ -1,6 +1,6 @@
 # Resource Link Audit — 2026-12-22
 
-A read-only browser audit checked the **35 unique resource cards** in the latest preview. The audit is a snapshot from one browser environment, not a permanent guarantee that a website is available.
+A read-only browser audit checked the **37 unique resource cards** in the latest preview. The audit is a snapshot from one browser environment, not a permanent guarantee that a website is available.
 
 | Result | Count | Handling |
 |---|---:|---|
@@ -8,7 +8,7 @@ A read-only browser audit checked the **35 unique resource cards** in the latest
 | PDF not inspected by browser | 2 | BCS preliminary and written syllabus PDFs. Both URLs are on the official BPSC domain, but the browser automation could not inspect the PDF documents. |
 | Server rejected browser request | 1 | Bangladesh Bank e-Recruitment. This is an automated-browser access limitation, not evidence that the official portal is invalid. |
 | CAPTCHA blocked | 1 | Bangladesh Bar Council. Do not attempt to bypass the challenge. |
-| Not checked | 9 | Includes six newer additions: Army, Navy, Air Force, BCC, UGC and Bdjobs; these links were not individually opened in the latest audit. |
+| Not checked | 11 | Includes six newer additions: Army, Navy, Air Force, BCC, UGC and Bdjobs, plus two newer English/math study links; these links were not individually opened in the latest audit. |
 
 ## Latest UI smoke test
 - Exactly 17 exam tracks were visible, including private bank, defence, ICT/technical, corporate/NGO and university recruitment.

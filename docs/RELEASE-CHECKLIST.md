@@ -5,6 +5,8 @@
 - [x] Local question creation and JSON question-pack import added.
 - [x] Evidence-based question scoring and daily plan core added.
 - [x] Mistake notebook and Study OS planner handoff added.
+- [x] Timed mock-test grading engine and negative marking added.
+- [x] Spaced-repetition flashcard scheduler added.
 - [ ] Import a curated, independently verified historical question dataset.
 - [ ] Add full timed mock-test engine, negative marking and detailed review.
 - [ ] Add chapter/topic flashcards and spaced repetition scheduling.

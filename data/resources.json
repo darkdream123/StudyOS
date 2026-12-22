@@ -11,7 +11,8 @@
     "verified": "official_source",
     "description": "Official government syllabus; verify applicable exam circular.",
     "access": "free_public",
-    "rights": "Official public government source"
+    "rights": "Official public government source",
+    "browserAuditStatus": "pdf_not_inspected_by_browser"
   },
   {
     "id": "bpsc-written-syllabus",
@@ -25,7 +26,8 @@
     "verified": "official_source",
     "description": "Official written syllabus PDF.",
     "access": "free_public",
-    "rights": "Official public government source"
+    "rights": "Official public government source",
+    "browserAuditStatus": "pdf_not_inspected_by_browser"
   },
   {
     "id": "bpsc",
@@ -40,7 +42,8 @@
     "verified": "official_source",
     "description": "BCS, non-cadre notices, exam information and publications.",
     "access": "free_public",
-    "rights": "Official public government source"
+    "rights": "Official public government source",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "bb",
@@ -54,7 +57,8 @@
     "verified": "official_source",
     "description": "Bankers' Selection Committee recruitment portal.",
     "access": "free_public",
-    "rights": "Official public government source"
+    "rights": "Official public government source",
+    "browserAuditStatus": "server_rejected_in_browser_audit"
   },
   {
     "id": "dpe",
@@ -68,7 +72,8 @@
     "verified": "official_source",
     "description": "Primary teacher recruitment notices and official information.",
     "access": "free_public",
-    "rights": "Official public government source"
+    "rights": "Official public government source",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "ntrca",
@@ -82,7 +87,8 @@
     "verified": "official_source",
     "description": "Teacher registration and recruitment notices.",
     "access": "free_public",
-    "rights": "Official public government source"
+    "rights": "Official public government source",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "alljobs",
@@ -97,7 +103,8 @@
     "verified": "official_source",
     "description": "Government recruitment applications and circulars using Teletalk.",
     "access": "free_public",
-    "rights": "Official public government source"
+    "rights": "Official public government source",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "railway",
@@ -111,7 +118,8 @@
     "verified": "official_source",
     "description": "Official railway notices and recruitment information.",
     "access": "free_public",
-    "rights": "Official public government source"
+    "rights": "Official public government source",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "police",
@@ -125,7 +133,8 @@
     "verified": "official_source",
     "description": "Police recruitment and official notices.",
     "access": "free_public",
-    "rights": "Official public government source"
+    "rights": "Official public government source",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "dgnm",
@@ -139,7 +148,8 @@
     "verified": "official_source",
     "description": "Nursing recruitment and official notices.",
     "access": "free_public",
-    "rights": "Official public government source"
+    "rights": "Official public government source",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "bjsc",
@@ -153,7 +163,8 @@
     "verified": "official_source",
     "description": "Judicial service recruitment and notices.",
     "access": "free_public",
-    "rights": "Official public government source"
+    "rights": "Official public government source",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "barcouncil",
@@ -167,7 +178,8 @@
     "verified": "official_source",
     "description": "Bar Council enrolment notices.",
     "access": "free_public",
-    "rights": "Official public government source"
+    "rights": "Official public government source",
+    "browserAuditStatus": "captcha_blocked_in_browser_audit"
   },
   {
     "id": "constitution",
@@ -184,7 +196,8 @@
     "verified": "official_source",
     "description": "Official public law text.",
     "access": "free_public",
-    "rights": "Official public government source"
+    "rights": "Official public government source",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "owlprep",
@@ -203,7 +216,8 @@
     "verified": "secondary_source",
     "description": "Exam-wise archive; verify individual paper year and source.",
     "access": "public_site",
-    "rights": "Third-party content; use source site and respect its rights."
+    "rights": "Third-party content; use source site and respect its rights.",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "somadhan",
@@ -222,7 +236,8 @@
     "verified": "secondary_source",
     "description": "Third-party question bank; do not bulk-copy without permission.",
     "access": "public_site",
-    "rights": "Third-party content; use source site and respect its rights."
+    "rights": "Third-party content; use source site and respect its rights.",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "bdgj",
@@ -240,7 +255,8 @@
     "verified": "secondary_source",
     "description": "Public study resource directory.",
     "access": "public_site",
-    "rights": "Third-party content; use source site and respect its rights."
+    "rights": "Third-party content; use source site and respect its rights.",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "questionarchive",
@@ -256,7 +272,8 @@
     "verified": "secondary_source",
     "description": "Exam-wise archive; verify each record and answer.",
     "access": "public_site",
-    "rights": "Third-party content; use source site and respect its rights."
+    "rights": "Third-party content; use source site and respect its rights.",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "preliquest",
@@ -274,7 +291,8 @@
     "verified": "secondary_source",
     "description": "Competitive exam preparation resources.",
     "access": "public_site",
-    "rights": "Third-party content; use source site and respect its rights."
+    "rights": "Third-party content; use source site and respect its rights.",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "biddabari",
@@ -291,7 +309,8 @@
     "verified": "secondary_source",
     "description": "Third-party publisher; check rights and access.",
     "access": "public_site",
-    "rights": "Third-party content; use source site and respect its rights."
+    "rights": "Third-party content; use source site and respect its rights.",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "anki",
@@ -308,7 +327,8 @@
     "verified": "official_project",
     "description": "GPL-3.0 project; linked only, not embedded.",
     "access": "open_source",
-    "rights": "Open-source project; respect GPL-3.0"
+    "rights": "Open-source project; respect GPL-3.0",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "nctb-books",
@@ -331,7 +351,8 @@
     "verified": "official_source",
     "access": "free_public",
     "rights": "Official public education board website; check individual publication rights",
-    "description": "Official NCTB website for curriculum and government textbook information. Use only publicly released textbooks and observe notices."
+    "description": "Official NCTB website for curriculum and government textbook information. Use only publicly released textbooks and observe notices.",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "9thgradeai-open-source",
@@ -347,7 +368,8 @@
     "verified": "MIT_code_license",
     "access": "open_source",
     "rights": "MIT applies to code; do not assume third-party question content is MIT. Review database/data content and rights before reuse.",
-    "description": "Full-stack reference for syllabus taxonomy, custom exams, question bank, timed mock tests, flashcards, adaptive planner and bilingual AI tutor."
+    "description": "Full-stack reference for syllabus taxonomy, custom exams, question bank, timed mock tests, flashcards, adaptive planner and bilingual AI tutor.",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "bcs-console",
@@ -361,7 +383,8 @@
     "verified": "GPL-3.0_code_license",
     "access": "open_source",
     "rights": "GPL-3.0 applies to code. Question dataset is third-party content; confirm its separate rights before reuse.",
-    "description": "BCS question database integration, custom practice, timed full mock tests, negative marking, mistake bank and subject analytics."
+    "description": "BCS question database integration, custom practice, timed full mock tests, negative marking, mistake bank and subject analytics.",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "job-candidate-suite",
@@ -379,7 +402,8 @@
     "verified": "MIT_code_license",
     "access": "open_source",
     "rights": "MIT code license; keep attribution and review any bundled data terms.",
-    "description": "Offline exam helper with eligibility/age checker, exam scoring, cadre preference, syllabus tracking and circular tools."
+    "description": "Offline exam helper with eligibility/age checker, exam scoring, cadre preference, syllabus tracking and circular tools.",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "bcs-prep-open",
@@ -393,7 +417,8 @@
     "verified": "public_source_license_unverified",
     "access": "public_source",
     "rights": "Public source repository; no LICENSE file verified in this review. Link only; do not copy code/content without permission.",
-    "description": "BCS prelim dashboard, syllabus topics, notes, timed mocks, flashcards and study planner."
+    "description": "BCS prelim dashboard, syllabus topics, notes, timed mocks, flashcards and study planner.",
+    "browserAuditStatus": "loaded_in_browser_audit"
   },
   {
     "id": "bcs-question-dataset",
@@ -407,6 +432,39 @@
     "verified": "rights_restricted_dataset",
     "access": "public_repository",
     "rights": "IMPORTANT: repository says dataset is NOT MIT; underlying question/explanation/image rights remain with original publishers. Do not bulk import or redistribute without permission/legal clearance.",
-    "description": "Publicly visible structured dataset repository; useful for schema and provenance research only until redistribution rights are confirmed."
+    "description": "Publicly visible structured dataset repository; useful for schema and provenance research only until redistribution rights are confirmed.",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "uttoron-bank",
+    "title": "Uttoron Academy Question Bank",
+    "titleBn": "উত্তরণ একাডেমি প্রশ্নব্যাংক",
+    "type": "question_archive",
+    "exams": [
+      "BCS"
+    ],
+    "url": "https://uttoron.academy/QuestionBank",
+    "verified": "third_party_source",
+    "access": "public_site",
+    "rights": "Third-party publisher content. Link only; do not copy or redistribute without permission.",
+    "description": "The BCS dataset repository inspected during research identifies this as its original source of question records."
+  },
+  {
+    "id": "muktoprep",
+    "title": "Muktoprep — free public exam preparation",
+    "titleBn": "মুক্তপ্রেপ — ফ্রি চাকরি প্রস্তুতি",
+    "type": "study_resources",
+    "exams": [
+      "BCS",
+      "Primary Teacher",
+      "BPSC Non-Cadre",
+      "Bank Recruitment",
+      "Other Public Recruitment"
+    ],
+    "url": "https://muktoprep.com/",
+    "verified": "third_party_public_site",
+    "access": "public_site",
+    "rights": "External platform. Verify each material's license before reuse; Study OS links only.",
+    "description": "Free, student-focused exam preparation platform describing a public-domain content curation approach."
   }
 ]

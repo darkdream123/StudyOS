@@ -45,3 +45,10 @@ Only verified historical occurrences may contribute to repeat frequency and pape
 
 ## Attribution and licensing
 The Study OS code license does not automatically license third-party content. Store content license per resource/question. For open-licensed content, preserve author, source, license name, license URL and required notices. For copyrighted material, store only metadata and a link unless written permission grants redistribution.
+
+
+## Specific third-party repository warning
+
+The public [SangbitDas/bcs-dataset](https://github.com/SangbitDas/bcs-dataset) repository has a separate `DATA_LICENSE.md`. It explicitly states that its dataset is not MIT, that underlying question text, explanations and images remain with original publishers, and that the uploader does not warrant a separate publisher license. The app may link to this repository for research, but must not bulk-import or redistribute its dataset until permission/legal clearance is obtained.
+
+MIT/GPL application-code licenses from other repositories do not automatically license third-party question data stored in those repositories. Review code and content licenses separately.

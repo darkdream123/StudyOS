@@ -139,3 +139,9 @@
 - Expanded the catalog from 12 to 17 tracks: private banks/financial institutions, defence/armed forces, ICT/technical recruitment, corporate/NGO/development sector, and public university/education institution jobs.
 - Added Army, Navy, Air Force, BCC, UGC and Bdjobs resources. Their browser audit status is explicitly `not_checked` until individually verified.
 - Current resource catalog: 35 unique links.
+
+
+## Starter practice pack (2026-12-22)
+- Added 30 original MCQs across Bangla, English, Mathematics, Bangladesh Affairs, ICT and Science.
+- Every item is explicitly marked `authored_practice`, has zero historical occurrences, and is marked `needs_review` pending educator review.
+- Each item includes an educational reference link. These are starter practice questions, not reconstructed or claimed past papers.

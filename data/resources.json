@@ -22,9 +22,9 @@
     "exams": [
       "BCS"
     ],
-    "url": "https://bpsc.gov.bd/sites/default/files/files/bpsc.portal.gov.bd/forms/93080aa6_ea3f_4dc7_abec_1df60f8b3a11/BCS%20Written%20Syllabus_forms_1030164849.pdf",
+    "url": "https://bpsc.gov.bd/sites/default/files/files/bpsc.portal.gov.bd/psc_exam/ee5e0215_ca52_4e38_99e9_67a5e7b898f4/SYLLABUS%20FOR%20BCS%20%28WRITTEN%29%20EXAMINATION.pdf",
     "verified": "official_source",
-    "description": "Official written syllabus PDF.",
+    "description": "Official BPSC written syllabus. The earlier file URL was inaccessible; this corrected official BPSC PDF URL was found in current search results.",
     "access": "free_public",
     "rights": "Official public government source",
     "browserAuditStatus": "pdf_not_inspected_by_browser"
@@ -466,5 +466,112 @@
     "access": "public_site",
     "rights": "External platform. Verify each material's license before reuse; Study OS links only.",
     "description": "Free, student-focused exam preparation platform describing a public-domain content curation approach."
+  },
+  {
+    "id": "bb-main",
+    "title": "Bangladesh Bank official website",
+    "titleBn": "বাংলাদেশ ব্যাংক অফিসিয়াল ওয়েবসাইট",
+    "type": "official_portal",
+    "exams": [
+      "Bank Recruitment"
+    ],
+    "subjects": [
+      "নিয়োগ বিজ্ঞপ্তি",
+      "ব্যাংকিং",
+      "অর্থনীতি"
+    ],
+    "url": "https://www.bb.org.bd/",
+    "verified": "official_source",
+    "access": "free_public",
+    "rights": "Official government central bank portal; recruitment applications may use the separate e-recruitment portal.",
+    "description": "Use the official Bangladesh Bank website for public notices; e-recruitment portal may reject automated browser requests."
+  },
+  {
+    "id": "bcs-dataset-reference",
+    "title": "BCS Preliminary Question Bank dataset (license restricted)",
+    "titleBn": "BCS বিগত প্রশ্ন ডেটাসেট (পুনর্বিতরণ অনুমোদিত নয়)",
+    "type": "dataset_reference",
+    "exams": [
+      "BCS"
+    ],
+    "subjects": [
+      "বাংলা",
+      "English",
+      "বাংলাদেশ বিষয়াবলি",
+      "আন্তর্জাতিক বিষয়াবলি",
+      "গণিত",
+      "বিজ্ঞান",
+      "ICT"
+    ],
+    "url": "https://github.com/SangbitDas/bcs-dataset",
+    "verified": "license_review_required",
+    "access": "public_repository",
+    "rights": "IMPORTANT: Repository DATA_LICENSE.md says question text, explanations and images remain copyrighted by original publisher(s), no separate redistribution license granted. Do not import or rehost dataset. Use only for metadata/research and seek rights-holder permission.",
+    "description": "Repository claims 5,350 questions across 41 BCS exams, but its own DATA_LICENSE explicitly says the dataset is not MIT and is not licensed for redistribution."
+  },
+  {
+    "id": "bcs-console-reference",
+    "title": "BCS Console — open-source exam app reference",
+    "titleBn": "BCS Console — ওপেন সোর্স অ্যাপ রেফারেন্স",
+    "type": "open_source_app",
+    "exams": [
+      "BCS"
+    ],
+    "subjects": [
+      "প্রশ্নব্যাংক",
+      "মক টেস্ট",
+      "সিলেবাস"
+    ],
+    "url": "https://github.com/SangbitDas/bcs-console",
+    "verified": "license_verified",
+    "access": "open_source",
+    "rights": "GPL-3.0 code license. Do not copy branded UI or third-party question content; comply with GPL obligations if reusing code.",
+    "description": "Open-source BCS-focused app with exam engine, topic syllabus and question bank; code license is GPL-3.0."
+  },
+  {
+    "id": "9thgradeai-reference",
+    "title": "9Th-Grade AI — full-stack open-source job exam prep reference",
+    "titleBn": "9Th-Grade AI — ফুল-স্ট্যাক ওপেন সোর্স প্রস্তুতি অ্যাপ",
+    "type": "open_source_app",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Other Public Recruitment"
+    ],
+    "subjects": [
+      "সিলেবাস",
+      "প্রশ্নব্যাংক",
+      "মক টেস্ট",
+      "Flashcards",
+      "AI Tutor"
+    ],
+    "url": "https://github.com/9thgradeai/9th-grade-ai-next",
+    "verified": "license_verified",
+    "access": "open_source",
+    "rights": "MIT code license. Project README reports its question bank and third-party content separately; inspect content rights before copying. Runtime requires Node 22+, Prisma/Postgres and configured AI provider keys for AI features.",
+    "description": "Full-stack Next.js/Prisma app with question bank, mock exams, spaced repetition, adaptive planner, bilingual AI tutor and 61+ tests claimed by its README."
+  },
+  {
+    "id": "job-candidate-suite-reference",
+    "title": "Job Exam Helper — offline open-source utility",
+    "titleBn": "Job Exam Helper — অফলাইন ওপেন সোর্স টুল",
+    "type": "open_source_tool",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Primary Teacher",
+      "NTRCA",
+      "Other Public Recruitment"
+    ],
+    "subjects": [
+      "Teletalk photo",
+      "বয়স যাচাই",
+      "সিলেবাস ট্র্যাকার"
+    ],
+    "url": "https://github.com/tbahsan/job-candidate-suite",
+    "verified": "license_verified",
+    "access": "open_source",
+    "rights": "MIT code license; inspect the exact repository license and third-party asset terms before reuse.",
+    "description": "Bengali-first offline PWA for Teletalk photo/signature, age/eligibility checks, cadre ranking and syllabus tracking."
   }
 ]

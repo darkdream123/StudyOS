@@ -309,5 +309,28 @@
     "description": "GPL-3.0 project; linked only, not embedded.",
     "access": "open_source",
     "rights": "Open-source project; respect GPL-3.0"
+  },
+  {
+    "id": "nctb-books",
+    "title": "National Curriculum and Textbook Board",
+    "titleBn": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB)",
+    "type": "official_portal",
+    "exams": [
+      "BCS",
+      "Primary Teacher",
+      "Other Public Recruitment"
+    ],
+    "subjects": [
+      "বাংলা",
+      "English",
+      "গণিত",
+      "বিজ্ঞান",
+      "ICT"
+    ],
+    "url": "https://nctb.gov.bd/",
+    "verified": "official_source",
+    "access": "free_public",
+    "rights": "Official public education board website; check individual publication rights",
+    "description": "Official NCTB website for curriculum and government textbook information. Use only publicly released textbooks and observe notices."
   }
 ]

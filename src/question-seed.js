@@ -1,0 +1,3 @@
+'use strict';
+function seedQuestionState(state,starterQuestions=[]){const current=state&&typeof state==='object'&&!Array.isArray(state)?state:{},questions=Array.isArray(current.questions)?current.questions:[];if(current.starterPackSeeded===true)return{...current,questions};if(questions.length)return{...current,questions,starterPackSeeded:true};return{...current,questions:Array.isArray(starterQuestions)?starterQuestions:[],starterPackSeeded:true}}
+export{seedQuestionState};

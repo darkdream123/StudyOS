@@ -1,0 +1,664 @@
+[
+  {
+    "id": "bpsc-prelim-syllabus",
+    "title": "BCS Preliminary Syllabus (official PDF)",
+    "titleBn": "বিসিএস প্রিলিমিনারি সিলেবাস",
+    "type": "official_pdf",
+    "exams": [
+      "BCS"
+    ],
+    "url": "https://bpsc.gov.bd/sites/default/files/files/bpsc.portal.gov.bd/psc_exam/b6ddf086_4358_4af8_af2f_4065f2c9799c/SYLLABUS%20FOR%20BCS%20PRILIMINARY%20TEST.pdf",
+    "verified": "official_source",
+    "description": "Official government syllabus; verify applicable exam circular.",
+    "access": "free_public",
+    "rights": "Official public government source",
+    "browserAuditStatus": "pdf_not_inspected_by_browser"
+  },
+  {
+    "id": "bpsc-written-syllabus",
+    "title": "BCS Written Syllabus (official PDF)",
+    "titleBn": "বিসিএস লিখিত সিলেবাস",
+    "type": "official_pdf",
+    "exams": [
+      "BCS"
+    ],
+    "url": "https://bpsc.gov.bd/sites/default/files/files/bpsc.portal.gov.bd/psc_exam/ee5e0215_ca52_4e38_99e9_67a5e7b898f4/SYLLABUS%20FOR%20BCS%20%28WRITTEN%29%20EXAMINATION.pdf",
+    "verified": "official_source",
+    "description": "Official BPSC written syllabus. The earlier file URL was inaccessible; this corrected official BPSC PDF URL was found in current search results.",
+    "access": "free_public",
+    "rights": "Official public government source",
+    "browserAuditStatus": "pdf_not_inspected_by_browser"
+  },
+  {
+    "id": "bpsc",
+    "title": "Bangladesh Public Service Commission",
+    "titleBn": "বাংলাদেশ সরকারি কর্ম কমিশন",
+    "type": "official_portal",
+    "exams": [
+      "BCS",
+      "BPSC Non-Cadre"
+    ],
+    "url": "https://bpsc.gov.bd/",
+    "verified": "official_source",
+    "description": "BCS, non-cadre notices, exam information and publications.",
+    "access": "free_public",
+    "rights": "Official public government source",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "bb",
+    "title": "Bangladesh Bank e-Recruitment",
+    "titleBn": "বাংলাদেশ ব্যাংক ই-রিক্রুটমেন্ট",
+    "type": "official_portal",
+    "exams": [
+      "Bank Recruitment"
+    ],
+    "url": "https://erecruitment.bb.org.bd/",
+    "verified": "official_source",
+    "description": "Bankers' Selection Committee recruitment portal.",
+    "access": "free_public",
+    "rights": "Official public government source",
+    "browserAuditStatus": "server_rejected_in_browser_audit"
+  },
+  {
+    "id": "dpe",
+    "title": "Directorate of Primary Education",
+    "titleBn": "প্রাথমিক শিক্ষা অধিদপ্তর",
+    "type": "official_portal",
+    "exams": [
+      "Primary Teacher"
+    ],
+    "url": "https://dpe.gov.bd/",
+    "verified": "official_source",
+    "description": "Primary teacher recruitment notices and official information.",
+    "access": "free_public",
+    "rights": "Official public government source",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "ntrca",
+    "title": "NTRCA official portal",
+    "titleBn": "এনটিআরসিএ অফিসিয়াল পোর্টাল",
+    "type": "official_portal",
+    "exams": [
+      "NTRCA"
+    ],
+    "url": "https://ntrca.gov.bd/",
+    "verified": "official_source",
+    "description": "Teacher registration and recruitment notices.",
+    "access": "free_public",
+    "rights": "Official public government source",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "alljobs",
+    "title": "Teletalk All Jobs",
+    "titleBn": "টেলিটক সকল সরকারি চাকরি",
+    "type": "official_portal",
+    "exams": [
+      "Ministry & Directorate",
+      "Other Public Recruitment"
+    ],
+    "url": "https://alljobs.teletalk.com.bd/",
+    "verified": "official_source",
+    "description": "Government recruitment applications and circulars using Teletalk.",
+    "access": "free_public",
+    "rights": "Official public government source",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "railway",
+    "title": "Bangladesh Railway",
+    "titleBn": "বাংলাদেশ রেলওয়ে",
+    "type": "official_portal",
+    "exams": [
+      "Railway"
+    ],
+    "url": "https://railway.gov.bd/",
+    "verified": "official_source",
+    "description": "Official railway notices and recruitment information.",
+    "access": "free_public",
+    "rights": "Official public government source",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "police",
+    "title": "Bangladesh Police",
+    "titleBn": "বাংলাদেশ পুলিশ",
+    "type": "official_portal",
+    "exams": [
+      "Police & Law Enforcement"
+    ],
+    "url": "https://www.police.gov.bd/",
+    "verified": "official_source",
+    "description": "Police recruitment and official notices.",
+    "access": "free_public",
+    "rights": "Official public government source",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "dgnm",
+    "title": "Directorate General of Nursing and Midwifery",
+    "titleBn": "নার্সিং ও মিডওয়াইফারি অধিদপ্তর",
+    "type": "official_portal",
+    "exams": [
+      "Nursing & Health"
+    ],
+    "url": "https://dgnm.gov.bd/",
+    "verified": "official_source",
+    "description": "Nursing recruitment and official notices.",
+    "access": "free_public",
+    "rights": "Official public government source",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "bjsc",
+    "title": "Bangladesh Judicial Service Commission",
+    "titleBn": "বাংলাদেশ জুডিশিয়াল সার্ভিস কমিশন",
+    "type": "official_portal",
+    "exams": [
+      "Bangladesh Judicial Service"
+    ],
+    "url": "https://bjsc.gov.bd/",
+    "verified": "official_source",
+    "description": "Judicial service recruitment and notices.",
+    "access": "free_public",
+    "rights": "Official public government source",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "barcouncil",
+    "title": "Bangladesh Bar Council",
+    "titleBn": "বাংলাদেশ বার কাউন্সিল",
+    "type": "official_portal",
+    "exams": [
+      "Bangladesh Bar Council"
+    ],
+    "url": "https://barcouncil.gov.bd/",
+    "verified": "official_source",
+    "description": "Bar Council enrolment notices.",
+    "access": "free_public",
+    "rights": "Official public government source",
+    "browserAuditStatus": "captcha_blocked_in_browser_audit"
+  },
+  {
+    "id": "constitution",
+    "title": "Constitution of Bangladesh (official laws portal)",
+    "titleBn": "বাংলাদেশের সংবিধান",
+    "type": "open_reference",
+    "exams": [
+      "BCS",
+      "BPSC Non-Cadre",
+      "Bangladesh Judicial Service",
+      "Bangladesh Bar Council"
+    ],
+    "url": "https://bdlaws.minlaw.gov.bd/act-367.html",
+    "verified": "official_source",
+    "description": "Official public law text.",
+    "access": "free_public",
+    "rights": "Official public government source",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "owlprep",
+    "title": "OwlPrep Previous Papers",
+    "titleBn": "OwlPrep বিগত প্রশ্নপত্র",
+    "type": "question_archive",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Primary Teacher",
+      "NTRCA",
+      "Railway",
+      "Other Public Recruitment"
+    ],
+    "url": "https://growwithowl.com/papers",
+    "verified": "secondary_source",
+    "description": "Exam-wise archive; verify individual paper year and source.",
+    "access": "public_site",
+    "rights": "Third-party content; use source site and respect its rights.",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "somadhan",
+    "title": "Somadhan Job Question Bank",
+    "titleBn": "সমাধান চাকরির প্রশ্নব্যাংক",
+    "type": "question_bank",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Primary Teacher",
+      "NTRCA",
+      "BPSC Non-Cadre",
+      "Other Public Recruitment"
+    ],
+    "url": "https://somadhan.app/job-question-bank",
+    "verified": "secondary_source",
+    "description": "Third-party question bank; do not bulk-copy without permission.",
+    "access": "public_site",
+    "rights": "Third-party content; use source site and respect its rights.",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "bdgj",
+    "title": "BD Government Jobs — free preparation resources",
+    "titleBn": "বিডি গভর্নমেন্ট জবস",
+    "type": "study_resources",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Primary Teacher",
+      "NTRCA",
+      "Other Public Recruitment"
+    ],
+    "url": "https://bdgovernmentjobs.com/en/prep/",
+    "verified": "secondary_source",
+    "description": "Public study resource directory.",
+    "access": "public_site",
+    "rights": "Third-party content; use source site and respect its rights.",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "questionarchive",
+    "title": "Question Archive",
+    "titleBn": "কোয়েশ্চন আর্কাইভ",
+    "type": "question_archive",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Other Public Recruitment"
+    ],
+    "url": "https://www.questionarchive.com/exams",
+    "verified": "secondary_source",
+    "description": "Exam-wise archive; verify each record and answer.",
+    "access": "public_site",
+    "rights": "Third-party content; use source site and respect its rights.",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "preliquest",
+    "title": "PreliQuest",
+    "titleBn": "প্রিলিকোয়েস্ট",
+    "type": "question_bank",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Primary Teacher",
+      "NTRCA",
+      "Other Public Recruitment"
+    ],
+    "url": "https://preliquest.com/",
+    "verified": "secondary_source",
+    "description": "Competitive exam preparation resources.",
+    "access": "public_site",
+    "rights": "Third-party content; use source site and respect its rights.",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "biddabari",
+    "title": "Biddabari question bank resources",
+    "titleBn": "বিদ্যাবাড়ি প্রশ্নব্যাংক",
+    "type": "question_bank",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Primary Teacher",
+      "Other Public Recruitment"
+    ],
+    "url": "https://biddabari.com/",
+    "verified": "secondary_source",
+    "description": "Third-party publisher; check rights and access.",
+    "access": "public_site",
+    "rights": "Third-party content; use source site and respect its rights.",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "anki",
+    "title": "AnkiDroid open-source spaced repetition",
+    "titleBn": "AnkiDroid ওপেন সোর্স রিভিশন",
+    "type": "open_source_tool",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Primary Teacher",
+      "NTRCA"
+    ],
+    "url": "https://github.com/ankidroid/Anki-Android",
+    "verified": "official_project",
+    "description": "GPL-3.0 project; linked only, not embedded.",
+    "access": "open_source",
+    "rights": "Open-source project; respect GPL-3.0",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "nctb-books",
+    "title": "National Curriculum and Textbook Board",
+    "titleBn": "জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB)",
+    "type": "official_portal",
+    "exams": [
+      "BCS",
+      "Primary Teacher",
+      "Other Public Recruitment"
+    ],
+    "subjects": [
+      "বাংলা",
+      "English",
+      "গণিত",
+      "বিজ্ঞান",
+      "ICT"
+    ],
+    "url": "https://nctb.gov.bd/",
+    "verified": "official_source",
+    "access": "free_public",
+    "rights": "Official public education board website; check individual publication rights",
+    "description": "Official NCTB website for curriculum and government textbook information. Use only publicly released textbooks and observe notices.",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "9thgradeai-open-source",
+    "title": "9Th-Grade AI — open-source exam preparation platform",
+    "titleBn": "9Th-Grade AI — ওপেন সোর্স চাকরি প্রস্তুতি প্ল্যাটফর্ম",
+    "type": "open_source_tool",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Other Public Recruitment"
+    ],
+    "url": "https://github.com/9thgradeai/9th-grade-ai-next",
+    "verified": "MIT_code_license",
+    "access": "open_source",
+    "rights": "MIT applies to code; do not assume third-party question content is MIT. Review database/data content and rights before reuse.",
+    "description": "Full-stack reference for syllabus taxonomy, custom exams, question bank, timed mock tests, flashcards, adaptive planner and bilingual AI tutor.",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "bcs-console",
+    "title": "BCS Console — GPL-3.0 BCS preparation platform",
+    "titleBn": "BCS Console — ওপেন সোর্স BCS প্রস্তুতি",
+    "type": "open_source_tool",
+    "exams": [
+      "BCS"
+    ],
+    "url": "https://github.com/SangbitDas/bcs-console",
+    "verified": "GPL-3.0_code_license",
+    "access": "open_source",
+    "rights": "GPL-3.0 applies to code. Question dataset is third-party content; confirm its separate rights before reuse.",
+    "description": "BCS question database integration, custom practice, timed full mock tests, negative marking, mistake bank and subject analytics.",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "job-candidate-suite",
+    "title": "Job Exam Helper — offline Bengali-first PWA",
+    "titleBn": "চাকরি পরীক্ষা সহায়ক — অফলাইন PWA",
+    "type": "open_source_tool",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Primary Teacher",
+      "NTRCA",
+      "Other Public Recruitment"
+    ],
+    "url": "https://github.com/tbahsan/job-candidate-suite",
+    "verified": "MIT_code_license",
+    "access": "open_source",
+    "rights": "MIT code license; keep attribution and review any bundled data terms.",
+    "description": "Offline exam helper with eligibility/age checker, exam scoring, cadre preference, syllabus tracking and circular tools.",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "bcs-prep-open",
+    "title": "BCS Prep: Preliminary",
+    "titleBn": "BCS Prep: Preliminary",
+    "type": "open_source_tool",
+    "exams": [
+      "BCS"
+    ],
+    "url": "https://github.com/AbirHasanPiash/bcs-prep",
+    "verified": "public_source_license_unverified",
+    "access": "public_source",
+    "rights": "Public source repository; no LICENSE file verified in this review. Link only; do not copy code/content without permission.",
+    "description": "BCS prelim dashboard, syllabus topics, notes, timed mocks, flashcards and study planner.",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "bcs-question-dataset",
+    "title": "BCS 10th–50th Question Dataset (rights-restricted)",
+    "titleBn": "BCS ১০ম–৫০তম প্রশ্ন ডেটাসেট (স্বত্ব যাচাই প্রয়োজন)",
+    "type": "question_archive",
+    "exams": [
+      "BCS"
+    ],
+    "url": "https://github.com/SangbitDas/bcs-dataset",
+    "verified": "rights_restricted_dataset",
+    "access": "public_repository",
+    "rights": "IMPORTANT: repository says dataset is NOT MIT; underlying question/explanation/image rights remain with original publishers. Do not bulk import or redistribute without permission/legal clearance.",
+    "description": "Publicly visible structured dataset repository; useful for schema and provenance research only until redistribution rights are confirmed.",
+    "browserAuditStatus": "loaded_in_browser_audit"
+  },
+  {
+    "id": "uttoron-bank",
+    "title": "Uttoron Academy Question Bank",
+    "titleBn": "উত্তরণ একাডেমি প্রশ্নব্যাংক",
+    "type": "question_archive",
+    "exams": [
+      "BCS"
+    ],
+    "url": "https://uttoron.academy/QuestionBank",
+    "verified": "third_party_source",
+    "access": "public_site",
+    "rights": "Third-party publisher content. Link only; do not copy or redistribute without permission.",
+    "description": "The BCS dataset repository inspected during research identifies this as its original source of question records.",
+    "browserAuditStatus": "not_checked"
+  },
+  {
+    "id": "muktoprep",
+    "title": "Muktoprep — free public exam preparation",
+    "titleBn": "মুক্তপ্রেপ — ফ্রি চাকরি প্রস্তুতি",
+    "type": "study_resources",
+    "exams": [
+      "BCS",
+      "Primary Teacher",
+      "BPSC Non-Cadre",
+      "Bank Recruitment",
+      "Other Public Recruitment"
+    ],
+    "url": "https://muktoprep.com/",
+    "verified": "third_party_public_site",
+    "access": "public_site",
+    "rights": "External platform. Verify each material's license before reuse; Study OS links only.",
+    "description": "Free, student-focused exam preparation platform describing a public-domain content curation approach.",
+    "browserAuditStatus": "not_checked"
+  },
+  {
+    "id": "bb-main",
+    "title": "Bangladesh Bank official website",
+    "titleBn": "বাংলাদেশ ব্যাংক অফিসিয়াল ওয়েবসাইট",
+    "type": "official_portal",
+    "exams": [
+      "Bank Recruitment"
+    ],
+    "subjects": [
+      "নিয়োগ বিজ্ঞপ্তি",
+      "ব্যাংকিং",
+      "অর্থনীতি"
+    ],
+    "url": "https://www.bb.org.bd/",
+    "verified": "official_source",
+    "access": "free_public",
+    "rights": "Official government central bank portal; recruitment applications may use the separate e-recruitment portal.",
+    "description": "Use the official Bangladesh Bank website for public notices; e-recruitment portal may reject automated browser requests.",
+    "browserAuditStatus": "not_checked"
+  },
+  {
+    "id": "army-recruitment",
+    "title": "Join Bangladesh Army",
+    "titleBn": "বাংলাদেশ সেনাবাহিনীতে যোগ দিন",
+    "type": "official_portal",
+    "exams": [
+      "Defence & Armed Forces"
+    ],
+    "subjects": [
+      "নিয়োগ",
+      "সিলেবাস",
+      "পরীক্ষার সময়সূচি"
+    ],
+    "url": "https://join.army.mil.bd/",
+    "verified": "official_source",
+    "access": "free_public",
+    "rights": "Official Bangladesh Army recruitment portal; notices and requirements vary by course.",
+    "description": "Official officer recruitment portal. Soldier recruitment may use a separate Teletalk portal.",
+    "browserAuditStatus": "not_checked"
+  },
+  {
+    "id": "navy-recruitment",
+    "title": "Join Bangladesh Navy",
+    "titleBn": "বাংলাদেশ নৌবাহিনীতে যোগ দিন",
+    "type": "official_portal",
+    "exams": [
+      "Defence & Armed Forces"
+    ],
+    "subjects": [
+      "Officer",
+      "Sailor",
+      "Civilian"
+    ],
+    "url": "https://www.joinnavy.navy.mil.bd/",
+    "verified": "official_source",
+    "access": "free_public",
+    "rights": "Official Bangladesh Navy recruitment portal.",
+    "description": "Officer, sailor and civilian entry routes and current recruitment notices.",
+    "browserAuditStatus": "not_checked"
+  },
+  {
+    "id": "airforce-recruitment",
+    "title": "Bangladesh Air Force Recruitment",
+    "titleBn": "বাংলাদেশ বিমান বাহিনী নিয়োগ",
+    "type": "official_portal",
+    "exams": [
+      "Defence & Armed Forces"
+    ],
+    "subjects": [
+      "Officer",
+      "Airmen",
+      "MODC"
+    ],
+    "url": "https://joinairforce.baf.mil.bd/index.php/",
+    "verified": "official_source",
+    "access": "free_public",
+    "rights": "Official Bangladesh Air Force recruitment portal.",
+    "description": "Recruitment circulars, written tests, physical/medical and exam schedules.",
+    "browserAuditStatus": "not_checked"
+  },
+  {
+    "id": "bcc",
+    "title": "Bangladesh Computer Council",
+    "titleBn": "বাংলাদেশ কম্পিউটার কাউন্সিল",
+    "type": "official_portal",
+    "exams": [
+      "ICT & Technical Recruitment"
+    ],
+    "subjects": [
+      "ICT",
+      "প্রযুক্তি",
+      "নিয়োগ"
+    ],
+    "url": "https://bcc.gov.bd/",
+    "verified": "official_source",
+    "access": "free_public",
+    "rights": "Official government organization portal; recruitment notices may be published separately.",
+    "description": "Official BCC portal for ICT-sector public information and notices.",
+    "browserAuditStatus": "not_checked"
+  },
+  {
+    "id": "ugc",
+    "title": "University Grants Commission Bangladesh",
+    "titleBn": "বাংলাদেশ বিশ্ববিদ্যালয় মঞ্জুরী কমিশন",
+    "type": "official_portal",
+    "exams": [
+      "Public University & Education Institution Jobs"
+    ],
+    "subjects": [
+      "বিশ্ববিদ্যালয়",
+      "শিক্ষা",
+      "নিয়োগ"
+    ],
+    "url": "https://ugc.gov.bd/",
+    "verified": "official_source",
+    "access": "free_public",
+    "rights": "Official UGC portal; universities publish their own recruitment circulars.",
+    "description": "Official higher-education regulator portal; check individual university websites for vacancies.",
+    "browserAuditStatus": "not_checked"
+  },
+  {
+    "id": "bdjobs",
+    "title": "Bdjobs — private and corporate recruitment",
+    "titleBn": "বিডিজবস — বেসরকারি ও কর্পোরেট নিয়োগ",
+    "type": "job_portal",
+    "exams": [
+      "Private Bank & Financial Institutions",
+      "Corporate, NGO & Development Sector",
+      "Public University & Education Institution Jobs"
+    ],
+    "subjects": [
+      "Aptitude",
+      "English",
+      "Interview",
+      "চাকরির বিজ্ঞপ্তি"
+    ],
+    "url": "https://bdjobs.com/",
+    "verified": "third_party_public_site",
+    "access": "public_site",
+    "rights": "Third-party job portal. Use as a discovery source; confirm vacancies on the employer's own website.",
+    "description": "Private-sector job discovery and recruitment listings; not a government authority.",
+    "browserAuditStatus": "not_checked"
+  },
+  {
+    "id": "british-council-grammar",
+    "title": "British Council LearnEnglish Grammar",
+    "titleBn": "ব্রিটিশ কাউন্সিল — ইংরেজি গ্রামার",
+    "type": "study_resources",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Private Bank & Financial Institutions",
+      "Primary Teacher",
+      "NTRCA"
+    ],
+    "subjects": [
+      "English",
+      "Grammar",
+      "Vocabulary"
+    ],
+    "url": "https://learnenglish.britishcouncil.org/grammar",
+    "verified": "reputable_free_learning_resource",
+    "access": "free_public",
+    "rights": "Free learning content on the provider site; follow its terms.",
+    "description": "Free grammar reference and practice for English preparation.",
+    "browserAuditStatus": "not_checked"
+  },
+  {
+    "id": "khan-academy-arithmetic",
+    "title": "Khan Academy Arithmetic",
+    "titleBn": "খান একাডেমি — পাটিগণিত",
+    "type": "study_resources",
+    "exams": [
+      "BCS",
+      "Bank Recruitment",
+      "Private Bank & Financial Institutions",
+      "Primary Teacher",
+      "Other Public Recruitment"
+    ],
+    "subjects": [
+      "Mathematics",
+      "Arithmetic",
+      "Percentage",
+      "Ratio"
+    ],
+    "url": "https://www.khanacademy.org/math/arithmetic",
+    "verified": "reputable_free_learning_resource",
+    "access": "free_public",
+    "rights": "Free educational resources; follow provider terms.",
+    "description": "Free arithmetic lessons and practice for quantitative aptitude.",
+    "browserAuditStatus": "not_checked"
+  }
+]

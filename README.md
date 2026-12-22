@@ -1,35 +1,41 @@
 # Study OS
 
-A personal, installable, offline-first study dashboard. This first release is a static PWA and requires no account, database, or paid service.
+Free, open-source, Bengali-first study dashboard and Bangladesh job-exam preparation PWA.
 
-## Features
-- Dashboard with study task overview and subject progress
-- Study planner with due dates, subject and priority
-- Subject tracker with weekly goals and completed hours
-- Question bank with answers and topics
-- Mock-test score history
-- Pomodoro focus timer and session log
-- Notes and resource links
-- Basic analytics
-- JSON export/import backup
-- English/Bangla interface toggle
-- Responsive layout and offline service-worker cache
+## Current modules
+- Personal dashboard, study planner, subjects, notes, Pomodoro and analytics.
+- Job Exam Prep: 17 exam tracks, 37-resource directory, 30 original starter MCQs across six subjects, question-pack JSON import, mistake tracking, daily routine generator and Study OS planner handoff.
+- Starter MCQs are labelled `authored_practice` and `needs_review`; they are not historical exam questions.
+- Question provenance and importance scoring core.
+- Timed mock test engine with negative marking and score review.
+- Spaced-repetition flashcards with next-review dates.
+- Local JSON backup and offline-first PWA shell.
+
+## Exam coverage
+BCS, BPSC non-cadre, public and private banks, primary teacher, NTRCA, ministries/directorates, railway, police, defence, nursing/health, ICT/technical, corporate/NGO, public universities, Bangladesh Judicial Service, Bar Council and other public recruitment.
 
 ## Run locally
-Open `index.html` in a browser. For PWA installation and service-worker support, serve this directory over HTTP, e.g. `python -m http.server 8000`, then visit `http://localhost:8000`.
+Serve the repository root over HTTP (required for ES modules and service workers):
+```bash
+python -m http.server 8000
+```
+Open `http://localhost:8000` and `http://localhost:8000/job-prep.html`.
 
-## Deploy
-Import this repository into Vercel as a static project. No build command is required; the output directory is the project root.
+## Tests
+Requires Node.js 20+:
+```bash
+npm test
+npm run check
+```
+
+## Content quality and legal use
+Historical questions require exam, year and inspectable source evidence. AI prediction, syllabus-core, teacher recommendation and verified historical records are distinct. Third-party books and paid materials are not copied or rehosted. See `docs/research/content-rights-and-sourcing.md`.
 
 ## Data and privacy
-Data is stored in browser `localStorage` on the device. It is not synced across devices and can be lost if browser storage is cleared. Use Settings & backup to export JSON regularly. This version intentionally has no authentication or cloud database.
+This release is local-first. Study records live in browser storage on the device; there is no cloud sync or account system. Export JSON backups regularly. Never store passwords, NID or sensitive identity information.
 
-## Roadmap
-- Cloud sync with explicit opt-in
-- Calendar integration and recurring plans
-- Timed quiz engine and question import
-- Charts and subject-level analytics
-- Accessibility and automated test coverage
+## Deployment
+Static Vercel deployment; no build command or paid API required.
 
 ## License
-MIT
+Application code is MIT licensed. Third-party content has its own license and is not automatically covered by the code license.

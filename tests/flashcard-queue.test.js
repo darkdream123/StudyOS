@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import{getDueFlashcards}from'../src/flashcard-queue.js';
+test('returns only unreviewed or due cards',()=>{const q=[{id:'a'},{id:'b'},{id:'c'}],r={b:{dueDate:'2026-12-24'},c:{dueDate:'2026-12-22'}};assert.deepEqual(getDueFlashcards(q,r,'2026-12-22').map(x=>x.id),['a','c'])});
+test('returns empty queue when every card is scheduled later',()=>assert.deepEqual(getDueFlashcards([{id:'a'}],{a:{dueDate:'2026-12-23'}},'2026-12-22'),[]));

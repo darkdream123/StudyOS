@@ -1,0 +1,339 @@
+[
+  {
+    "id": "bcs",
+    "name": "BCS",
+    "nameBn": "বিসিএস",
+    "stages": [
+      "প্রিলিমিনারি",
+      "লিখিত",
+      "ভাইভা"
+    ],
+    "authority": "Bangladesh Public Service Commission",
+    "officialUrl": "https://bpsc.gov.bd/",
+    "subjects": [
+      "বাংলা",
+      "English",
+      "বাংলাদেশ বিষয়াবলি",
+      "আন্তর্জাতিক বিষয়াবলি",
+      "ভূগোল ও পরিবেশ",
+      "সাধারণ বিজ্ঞান",
+      "ICT",
+      "গাণিতিক যুক্তি",
+      "মানসিক দক্ষতা",
+      "নৈতিকতা ও সুশাসন"
+    ]
+  },
+  {
+    "id": "bpsc-noncadre",
+    "name": "BPSC Non-Cadre",
+    "nameBn": "বিপিএসসি নন-ক্যাডার",
+    "stages": [
+      "প্রিলিমিনারি",
+      "লিখিত"
+    ],
+    "authority": "Bangladesh Public Service Commission",
+    "officialUrl": "https://bpsc.gov.bd/",
+    "subjects": [
+      "বাংলা",
+      "English",
+      "গণিত",
+      "সাধারণ জ্ঞান",
+      "ICT",
+      "পদ-সংশ্লিষ্ট বিষয়"
+    ]
+  },
+  {
+    "id": "bank",
+    "name": "Bank Recruitment",
+    "nameBn": "ব্যাংক নিয়োগ",
+    "stages": [
+      "প্রিলিমিনারি",
+      "লিখিত",
+      "ভাইভা"
+    ],
+    "authority": "Bangladesh Bank / Bankers' Selection Committee",
+    "officialUrl": "https://erecruitment.bb.org.bd/",
+    "subjects": [
+      "বাংলা",
+      "English",
+      "গণিত",
+      "Analytical Ability",
+      "সাধারণ জ্ঞান",
+      "ICT"
+    ]
+  },
+  {
+    "id": "primary",
+    "name": "Primary Teacher",
+    "nameBn": "প্রাথমিক শিক্ষক নিয়োগ",
+    "stages": [
+      "লিখিত/MCQ",
+      "ভাইভা"
+    ],
+    "authority": "Directorate of Primary Education",
+    "officialUrl": "https://dpe.gov.bd/",
+    "subjects": [
+      "বাংলা",
+      "English",
+      "গণিত",
+      "সাধারণ জ্ঞান",
+      "প্রাথমিক শিক্ষা"
+    ]
+  },
+  {
+    "id": "ntrca",
+    "name": "NTRCA",
+    "nameBn": "এনটিআরসিএ শিক্ষক নিবন্ধন",
+    "stages": [
+      "প্রিলিমিনারি",
+      "লিখিত",
+      "ভাইভা"
+    ],
+    "authority": "Non-Government Teachers' Registration and Certification Authority",
+    "officialUrl": "https://ntrca.gov.bd/",
+    "subjects": [
+      "বাংলা",
+      "English",
+      "সাধারণ জ্ঞান",
+      "ICT",
+      "বিষয়ভিত্তিক জ্ঞান"
+    ]
+  },
+  {
+    "id": "ministry",
+    "name": "Ministry & Directorate",
+    "nameBn": "মন্ত্রণালয় ও অধিদপ্তর",
+    "stages": [
+      "MCQ",
+      "লিখিত",
+      "ব্যবহারিক",
+      "ভাইভা"
+    ],
+    "authority": "Respective recruiting authority / Teletalk",
+    "officialUrl": "https://alljobs.teletalk.com.bd/",
+    "subjects": [
+      "বাংলা",
+      "English",
+      "গণিত",
+      "সাধারণ জ্ঞান",
+      "ICT",
+      "দাপ্তরিক কাজ"
+    ]
+  },
+  {
+    "id": "railway",
+    "name": "Railway",
+    "nameBn": "রেলওয়ে নিয়োগ",
+    "stages": [
+      "MCQ/লিখিত",
+      "ব্যবহারিক",
+      "ভাইভা"
+    ],
+    "authority": "Bangladesh Railway",
+    "officialUrl": "https://railway.gov.bd/",
+    "subjects": [
+      "বাংলা",
+      "English",
+      "গণিত",
+      "সাধারণ জ্ঞান",
+      "ICT"
+    ]
+  },
+  {
+    "id": "police",
+    "name": "Police & Law Enforcement",
+    "nameBn": "পুলিশ ও আইনশৃঙ্খলা বাহিনী",
+    "stages": [
+      "লিখিত",
+      "শারীরিক পরীক্ষা",
+      "ভাইভা"
+    ],
+    "authority": "Bangladesh Police",
+    "officialUrl": "https://www.police.gov.bd/",
+    "subjects": [
+      "বাংলা",
+      "English",
+      "গণিত",
+      "সাধারণ জ্ঞান",
+      "মানসিক দক্ষতা"
+    ]
+  },
+  {
+    "id": "nursing",
+    "name": "Nursing & Health",
+    "nameBn": "নার্সিং ও স্বাস্থ্য অধিদপ্তর",
+    "stages": [
+      "MCQ",
+      "লিখিত",
+      "ভাইভা"
+    ],
+    "authority": "Directorate General of Nursing and Midwifery",
+    "officialUrl": "https://dgnm.gov.bd/",
+    "subjects": [
+      "সাধারণ বিজ্ঞান",
+      "জীববিজ্ঞান",
+      "বাংলা",
+      "English",
+      "গণিত",
+      "সাধারণ জ্ঞান"
+    ]
+  },
+  {
+    "id": "bjs",
+    "name": "Bangladesh Judicial Service",
+    "nameBn": "বাংলাদেশ জুডিশিয়াল সার্ভিস",
+    "stages": [
+      "প্রিলিমিনারি",
+      "লিখিত",
+      "ভাইভা"
+    ],
+    "authority": "Bangladesh Judicial Service Commission",
+    "officialUrl": "https://bjsc.gov.bd/",
+    "subjects": [
+      "আইন",
+      "বাংলা",
+      "English",
+      "সাধারণ জ্ঞান",
+      "সংবিধান"
+    ]
+  },
+  {
+    "id": "bar",
+    "name": "Bangladesh Bar Council",
+    "nameBn": "বাংলাদেশ বার কাউন্সিল",
+    "stages": [
+      "MCQ",
+      "লিখিত",
+      "ভাইভা"
+    ],
+    "authority": "Bangladesh Bar Council",
+    "officialUrl": "https://barcouncil.gov.bd/",
+    "subjects": [
+      "আইন",
+      "সংবিধান",
+      "সিভিল ও ক্রিমিনাল প্রসিডিউর"
+    ]
+  },
+  {
+    "id": "other",
+    "name": "Other Public Recruitment",
+    "nameBn": "অন্যান্য সরকারি নিয়োগ",
+    "stages": [
+      "বিজ্ঞপ্তি অনুযায়ী"
+    ],
+    "authority": "Relevant recruiting authority",
+    "officialUrl": "https://bangladesh.gov.bd/",
+    "subjects": [
+      "বাংলা",
+      "English",
+      "গণিত",
+      "সাধারণ জ্ঞান",
+      "ICT",
+      "পদ-সংশ্লিষ্ট বিষয়"
+    ]
+  },
+  {
+    "id": "private-bank",
+    "name": "Private Bank & Financial Institutions",
+    "nameBn": "বেসরকারি ব্যাংক ও আর্থিক প্রতিষ্ঠান",
+    "stages": [
+      "Aptitude/MCQ",
+      "Written",
+      "Viva"
+    ],
+    "authority": "Individual banks and financial institutions; Bangladesh Bank is the regulator",
+    "officialUrl": "https://www.bb.org.bd/",
+    "subjects": [
+      "English",
+      "গণিত",
+      "Analytical Ability",
+      "ব্যাংকিং",
+      "সাধারণ জ্ঞান",
+      "ICT"
+    ]
+  },
+  {
+    "id": "defence",
+    "name": "Defence & Armed Forces",
+    "nameBn": "প্রতিরক্ষা ও সশস্ত্র বাহিনী",
+    "stages": [
+      "প্রিলিমিনারি",
+      "লিখিত",
+      "ISSB/শারীরিক",
+      "মেডিকেল",
+      "ভাইভা"
+    ],
+    "authority": "Bangladesh Army, Navy and Air Force",
+    "officialUrl": "https://join.army.mil.bd/",
+    "subjects": [
+      "বাংলা",
+      "English",
+      "গণিত",
+      "সাধারণ জ্ঞান",
+      "মানসিক দক্ষতা",
+      "শারীরিক প্রস্তুতি"
+    ]
+  },
+  {
+    "id": "ict-technical",
+    "name": "ICT & Technical Recruitment",
+    "nameBn": "আইসিটি ও কারিগরি নিয়োগ",
+    "stages": [
+      "MCQ",
+      "লিখিত",
+      "ব্যবহারিক",
+      "ভাইভা"
+    ],
+    "authority": "Bangladesh Computer Council and respective technical authorities",
+    "officialUrl": "https://bcc.gov.bd/",
+    "subjects": [
+      "Computer Science",
+      "Programming",
+      "Networking",
+      "Database",
+      "ICT",
+      "গণিত",
+      "English"
+    ]
+  },
+  {
+    "id": "corporate-ngo",
+    "name": "Corporate, NGO & Development Sector",
+    "nameBn": "কর্পোরেট, এনজিও ও উন্নয়ন সংস্থা",
+    "stages": [
+      "Aptitude",
+      "Written/Case Study",
+      "Interview"
+    ],
+    "authority": "Individual employers and recruitment platforms",
+    "officialUrl": "https://bdjobs.com/",
+    "subjects": [
+      "English",
+      "গণিত",
+      "Analytical Ability",
+      "Communication",
+      "Computer Skills",
+      "General Knowledge"
+    ]
+  },
+  {
+    "id": "university",
+    "name": "Public University & Education Institution Jobs",
+    "nameBn": "পাবলিক বিশ্ববিদ্যালয় ও শিক্ষা প্রতিষ্ঠানের চাকরি",
+    "stages": [
+      "MCQ/Written",
+      "Subject Test",
+      "Viva"
+    ],
+    "authority": "Individual universities and education authorities",
+    "officialUrl": "https://ugc.gov.bd/",
+    "subjects": [
+      "বাংলা",
+      "English",
+      "গণিত",
+      "সাধারণ জ্ঞান",
+      "বিষয়ভিত্তিক জ্ঞান",
+      "ICT"
+    ]
+  }
+]

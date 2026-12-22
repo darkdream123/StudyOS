@@ -25,6 +25,11 @@
       "name": "Study Planner",
       "url": "./index.html",
       "description": "Open Study OS planner"
+    },
+    {
+      "name": "Mock Test",
+      "url": "./practice-lab.html",
+      "description": "Timed mock tests and flashcards"
     }
   ]
 }

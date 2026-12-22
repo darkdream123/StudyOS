@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><meta name="description" content="Study OS — your personal study command center">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="styles.css"><title>Study OS</title>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="brand-icon">S</div><div><b>Study OS</b><small>PERSONAL LEARNING SYSTEM</small></div></div>
+  <div class="nav-label">WORKSPACE</div>
+  <nav id="nav">
+    <button class="nav-item active" data-page="dashboard">◫ <span data-i18n="dashboard">Dashboard</span></button>
+    <button class="nav-item" data-page="planner">▦ <span data-i18n="planner">Study planner</span></button>
+    <button class="nav-item" data-page="subjects">▤ <span data-i18n="subjects">Subjects</span></button>
+    <button class="nav-item" data-page="questions">▧ <span data-i18n="questions">Question bank</span></button>
+    <button class="nav-item" data-page="tests">◉ <span data-i18n="tests">Mock tests</span></button>
+    <button class="nav-item" data-page="focus">◷ <span data-i18n="focus">Focus room</span></button>
+    <button class="nav-item" data-page="notes">▱ <span data-i18n="notes">Notes</span></button>
+    <button class="nav-item" data-page="resources">▣ <span data-i18n="resources">Resource vault</span></button>
+    <button class="nav-item" data-page="analytics">⌁ <span data-i18n="analytics">Analytics</span></button>
+  </nav>
+  <div class="sidebar-bottom"><div class="offline"><i></i> Offline-ready workspace</div><button class="nav-item" data-page="settings">⚙ <span data-i18n="settings">Settings & backup</span></button></div>
+</aside>
+<main class="main">
+<header class="topbar"><button class="mobile-menu" id="menu">☰</button><div><div class="eyebrow" id="today"></div><h1 id="page-title">Dashboard</h1></div><div class="top-actions"><button class="icon-btn" id="lang">বাংলা</button><div class="avatar">N</div></div></header>
+<div id="view" class="content"></div>
+<footer>Study OS <span>•</span> Your data stays in this browser unless you export it.</footer>
+</main>
+</div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>

@@ -1,4 +1,4 @@
-const CACHE="study-os-cache-v5";
+const CACHE="study-os-cache-v6";
 const ASSETS=["./","./index.html","./styles.css","./app.js","./storage.js","./manifest.webmanifest","./assets/icon.svg","./job-prep.html","./job-prep.css","./job-prep.js","./src/job-exam-core.js","./src/study-scheduler.js","./src/resource-security.js","./data/exams.json","./data/resources.json","./data/questions.json","./data/questions.schema.json","./src/mock-engine.js","./src/spaced-repetition.js","./src/flashcard-queue.js","./practice-lab.html","./practice-lab.js"];
 self.addEventListener("install",event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));

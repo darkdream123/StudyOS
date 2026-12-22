@@ -115,6 +115,13 @@
           }
         }
       }
+    },
+    "referenceTitle": {
+      "type": "string"
+    },
+    "referenceUrl": {
+      "type": "string",
+      "format": "uri"
     }
   }
 }

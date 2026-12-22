@@ -43,3 +43,22 @@
 - Google Play listing text is a feature inventory, not independent validation of content quality or question counts.
 - Do not copy proprietary question banks, app screenshots, branding, lesson text or paid PDFs.
 - The app must state it is independent and not affiliated with any government authority.
+
+## Additional open-source and public-code projects
+
+These repositories were inspected through their public README/license files on 2026-12-22:
+
+- [9Th-Grade AI](https://github.com/9thgradeai/9th-grade-ai-next) — MIT-licensed application code; full-stack taxonomy, custom exam engine, question bank, mock tests, SRS flashcards, planner and bilingual AI tutor. The code license does not automatically settle the rights of every third-party question/content file.
+- [BCS Console](https://github.com/SangbitDas/bcs-console) — GPL-3.0 application code; 10th–50th BCS practice, negative marking, timed full tests, mistake bank and subject analytics. Review GPL obligations before copying code.
+- [Job Exam Helper](https://github.com/tbahsan/job-candidate-suite) — MIT code; offline Bengali-first PWA with eligibility/age tools, exam scoring, cadre preference and syllabus/circular tracking.
+- [BCS Prep: Preliminary](https://github.com/AbirHasanPiash/bcs-prep) — public source and live PWA with topic notes, mock tests, flashcards and planner; no repository LICENSE file was verified in this review, so link only.
+- [BCS Question Dataset](https://github.com/SangbitDas/bcs-dataset) — README claims 5,350 questions for 41 papers. Crucial: its separate DATA_LICENSE.md explicitly says the dataset is NOT MIT and underlying content rights remain with original publishers (primarily Uttoron and/or PSC). Do not bulk-copy or redistribute it without permission/legal clearance.
+
+### Architecture lessons to adopt
+- Deep syllabus taxonomy and subject/topic/subtopic filters.
+- Full-length BCS mock simulation with 200 questions, 120-minute timer, +1/−0.5 scoring and answer review.
+- SRS flashcards, bookmarks and mistake bank.
+- Offline-first PWA and export/import.
+- Evidence-aware content data separated from app code.
+
+The existing Study OS implementation takes inspiration from these feature patterns only; it does not copy their code, UI assets, or question datasets.

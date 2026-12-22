@@ -4,7 +4,8 @@ Free, open-source, Bengali-first study dashboard and Bangladesh job-exam prepara
 
 ## Current modules
 - Personal dashboard, study planner, subjects, notes, Pomodoro and analytics.
-- Job Exam Prep: exam tracks, official/public resource directory, local question practice, question-pack JSON import, mistake tracking, daily routine generator and Study OS planner handoff.
+- Job Exam Prep: 17 exam tracks, 37-resource directory, 30 original starter MCQs across six subjects, question-pack JSON import, mistake tracking, daily routine generator and Study OS planner handoff.
+- Starter MCQs are labelled `authored_practice` and `needs_review`; they are not historical exam questions.
 - Question provenance and importance scoring core.
 - Timed mock test engine with negative marking and score review.
 - Spaced-repetition flashcards with next-review dates.

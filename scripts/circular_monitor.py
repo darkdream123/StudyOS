@@ -14,8 +14,13 @@ from bs4 import BeautifulSoup
 
 SOURCES = [
     {"name": "Teletalk Alljobs", "url": "https://vas.teletalk.com.bd/clientLivejobs.php", "type": "official_aggregator"},
+    {"name": "National Job Portal", "url": "https://jobsbangladesh.gov.bd/", "type": "official_aggregator"},
     {"name": "BPSC notifications", "url": "https://bpsc.gov.bd/pages/notification-circulars", "type": "official"},
     {"name": "BPSC recruitment portal", "url": "https://bpsc.teletalk.com.bd/", "type": "official"},
+    {"name": "Bangladesh Bank e-Recruitment", "url": "https://erecruitment.bb.org.bd/", "type": "official"},
+    {"name": "NTRCA", "url": "https://ntrca.gov.bd/", "type": "official"},
+    {"name": "Directorate of Primary Education", "url": "https://dpe.gov.bd/", "type": "official"},
+    {"name": "Bangladesh Railway", "url": "https://railway.gov.bd/", "type": "official"}
 ]
 HEADERS = {"User-Agent": "StudyOS-CircularMonitor/1.0 (+https://github.com/darkdream123/StudyOS)"}
 DATE_RE = re.compile(r"\b(?:\d{1,2}[-/ ](?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*[-/ ]\d{2,4}|\d{1,2}[-/]\d{1,2}[-/]\d{2,4}|\d{4}-\d{2}-\d{2})\b", re.I)

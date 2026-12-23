@@ -24,7 +24,7 @@ Import this repository into Vercel as a static project. No build command is requ
 ## Data and privacy
 Data is stored in browser `localStorage` on the device. It is not synced across devices and can be lost if browser storage is cleared. Use Settings & backup to export JSON regularly. This version intentionally has no authentication or cloud database.
 
-## Roadmap
+## Bangladesh Job Preparation\n- Job Prep Studio: `job-prep.html`\n- Circular discovery dashboard: `circulars.html`\n- Scheduled public-source discovery workflow: every 6 hours via GitHub Actions; results are marked `needs_human_review` until verified.\n- Android debug APK workflow: GitHub Actions → Build Android debug APK. The APK is a remote-content wrapper and requires internet for current content.\n\n## Roadmap
 - Cloud sync with explicit opt-in
 - Calendar integration and recurring plans
 - Timed quiz engine and question import

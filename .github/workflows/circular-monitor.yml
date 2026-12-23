@@ -1,6 +1,10 @@
 name: Refresh Bangladesh job circular discovery feed
 
 on:
+  push:
+    paths:
+      - "scripts/circular_monitor.py"
+      - ".github/workflows/circular-monitor.yml"
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:

@@ -60,30 +60,39 @@ def extract(source, html):
     return rows
 
 def main():
-    all_rows, errors = [], []
     target = Path("data/circulars/feed.json")
     previous = {}
     if target.exists():
-        try:\n            previous = json.loads(target.read_text(encoding="utf-8"))\n        except Exception:\n            previous = {}\n    old_by_hash = {item.get("content_hash"): item for item in previous.get("items", [])}\n    for source in SOURCES:
+        try:
+            previous = json.loads(target.read_text(encoding="utf-8"))
+        except Exception:
+            previous = {}
+    old_by_hash = {item.get("content_hash"): item for item in previous.get("items", [])}
+    all_rows, errors = [], []
+    for source in SOURCES:
         try:
             rows = extract(source, fetch(source["url"]))
-            all_rows.extend(rows)
+            for row in rows:
+                old = old_by_hash.get(row["content_hash"])
+                if old:
+                    row["discovered_at"] = old.get("discovered_at", row["discovered_at"])
+                all_rows.append(row)
             print(f"{source['name']}: {len(rows)} candidate links")
         except Exception as exc:
             errors.append({"source": source["name"], "error": str(exc)})
             print(f"WARN {source['name']}: {exc}", file=sys.stderr)
-    # Keep a stable newest-first feed, deduplicated by canonical content hash.
     dedup = {row["content_hash"]: row for row in all_rows}
+    items = sorted(dedup.values(), key=lambda x: x["discovered_at"], reverse=True)
+    unchanged = items == previous.get("items", []) and errors == previous.get("source_errors", [])
     payload = {
         "schema_version": 1,
-        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "generated_at": previous.get("generated_at") if unchanged else datetime.now(timezone.utc).isoformat(),
         "discovery_only": True,
         "verification_note": "Automatically discovered candidates. Confirm each notice on its issuing authority before relying on it.",
         "sources_checked": SOURCES,
         "source_errors": errors,
-        "items": sorted(dedup.values(), key=lambda x: x["discovered_at"], reverse=True)
+        "items": items
     }
-    target = Path("data/circulars/feed.json")
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Wrote {len(payload['items'])} candidates to {target}")

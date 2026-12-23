@@ -1,0 +1,38 @@
+name: Refresh Bangladesh job circular discovery feed
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: circular-feed-refresh
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install crawler dependencies
+        run: pip install requests beautifulsoup4
+      - name: Collect public official notice links
+        run: python scripts/circular_monitor.py
+      - name: Commit feed when changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/circulars/feed.json
+          if git diff --cached --quiet; then
+            echo "No circular feed changes."
+          else
+            git commit -m "chore: refresh circular discovery feed"
+            git push
+          fi

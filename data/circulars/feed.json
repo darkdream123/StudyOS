@@ -1,12 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T06:29:02.933990+00:00",
+  "generated_at": "2026-12-23T18:58:57.746460+00:00",
   "discovery_only": true,
   "verification_note": "Automatically discovered candidates. Confirm each notice on its issuing authority before relying on it.",
   "sources_checked": [
     {
       "name": "Teletalk Alljobs",
       "url": "https://vas.teletalk.com.bd/clientLivejobs.php",
+      "type": "official_aggregator"
+    },
+    {
+      "name": "National Job Portal",
+      "url": "https://jobsbangladesh.gov.bd/",
       "type": "official_aggregator"
     },
     {
@@ -18,6 +23,26 @@
       "name": "BPSC recruitment portal",
       "url": "https://bpsc.teletalk.com.bd/",
       "type": "official"
+    },
+    {
+      "name": "Bangladesh Bank e-Recruitment",
+      "url": "https://erecruitment.bb.org.bd/",
+      "type": "official"
+    },
+    {
+      "name": "NTRCA",
+      "url": "https://ntrca.gov.bd/",
+      "type": "official"
+    },
+    {
+      "name": "Directorate of Primary Education",
+      "url": "https://dpe.gov.bd/",
+      "type": "official"
+    },
+    {
+      "name": "Bangladesh Railway",
+      "url": "https://railway.gov.bd/",
+      "type": "official"
     }
   ],
   "source_errors": [
@@ -26,11 +51,75 @@
       "error": "HTTPSConnectionPool(host='vas.teletalk.com.bd', port=443): Max retries exceeded with url: /clientLivejobs.php (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))"
     },
     {
+      "source": "National Job Portal",
+      "error": "HTTPSConnectionPool(host='jobsbangladesh.gov.bd', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobsbangladesh.gov.bd', port=443): Failed to resolve 'jobsbangladesh.gov.bd' ([Errno -2] Name or service not known)\"))"
+    },
+    {
       "source": "BPSC recruitment portal",
       "error": "HTTPSConnectionPool(host='bpsc.teletalk.com.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))"
+    },
+    {
+      "source": "Bangladesh Bank e-Recruitment",
+      "error": "HTTPSConnectionPool(host='erecruitment.bb.org.bd', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='erecruitment.bb.org.bd', port=443): Failed to resolve 'erecruitment.bb.org.bd' ([Errno -3] Temporary failure in name resolution)\"))"
+    },
+    {
+      "source": "NTRCA",
+      "error": "HTTPSConnectionPool(host='ntrca.gov.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+    },
+    {
+      "source": "Directorate of Primary Education",
+      "error": "HTTPSConnectionPool(host='dpe.gov.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     }
   ],
   "items": [
+    {
+      "id": "fc72e33b33d2aafc0fd8",
+      "title": "চীফ কমার্শিয়াল ম্যানেজার (পূর্ব) এর কার্যালয়, চট্টগ্রাম এর \"উন্মুক্ত দরপ্রস্তাব দাখিল সংক্রান্ত বিজ্ঞপ্তি\" ০৮-১২-২০২৬ সাধারণ",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "Bangladesh Railway",
+      "source_type": "official",
+      "source_url": "https://railway.gov.bd/pages/notices/চীফ-কমার্শিয়াল-ম্যানেজার-পূর্ব-এর-কার্যালয়-চট্টগ্রাম-এর-উন্মুক্ত-দরপ্রস্তাব-দাখিল-সংক্রান্ত-বিজ্ঞপ্তি-cdn8s7-6b1790d1b8846833ac0a06ed",
+      "listing_url": "https://railway.gov.bd/",
+      "discovered_at": "2026-12-23T18:58:57.743426+00:00",
+      "published_date_text": "০৮-১২-২০২৬",
+      "deadline_text": null,
+      "raw_excerpt": "চীফ কমার্শিয়াল ম্যানেজার (পূর্ব) এর কার্যালয়, চট্টগ্রাম এর \"উন্মুক্ত দরপ্রস্তাব দাখিল সংক্রান্ত বিজ্ঞপ্তি\" ০৮-১২-২০২৬ সাধারণ",
+      "verification_status": "needs_human_review",
+      "content_hash": "fc72e33b33d2aafc0fd805e8be383614ef1a8ee4ec309944d0e25bc47d161465"
+    },
+    {
+      "id": "c0eb4f48f140dad5e874",
+      "title": "নিয়োগ সংক্রান্ত বিজ্ঞপ্তি",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "Bangladesh Railway",
+      "source_type": "official",
+      "source_url": "https://railway.gov.bd/pages/common-documents?filters=%7B%22doctype%22%3A%20%22691995ef933eb65569ddc1e3%22%7D",
+      "listing_url": "https://railway.gov.bd/",
+      "discovered_at": "2026-12-23T18:58:57.741948+00:00",
+      "published_date_text": null,
+      "deadline_text": null,
+      "raw_excerpt": "নিয়োগ সংক্রান্ত বিজ্ঞপ্তি",
+      "verification_status": "needs_human_review",
+      "content_hash": "c0eb4f48f140dad5e874d5839eea70d65f9d5c18fd0a8cde17a9e10ec238ab4c"
+    },
+    {
+      "id": "a1fa6077869cbc1f2308",
+      "title": "বিজ্ঞপ্তি",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "Bangladesh Railway",
+      "source_type": "official",
+      "source_url": "https://railway.gov.bd/",
+      "listing_url": "https://railway.gov.bd/",
+      "discovered_at": "2026-12-23T18:58:57.741740+00:00",
+      "published_date_text": null,
+      "deadline_text": null,
+      "raw_excerpt": "বিজ্ঞপ্তি টেন্ডার/NOA/EOI নোটিশ ই-জিপি পুনর্বাসন পরিকল্পনা নিয়োগ সংক্রান্ত বিজ্ঞপ্তি",
+      "verification_status": "needs_human_review",
+      "content_hash": "a1fa6077869cbc1f2308da45c577e0a7c426f964191ca510fca0a3e7f7b34500"
+    },
     {
       "id": "d7bf49213da1731c25e0",
       "title": "দেখুন",
@@ -43,7 +132,7 @@
       "discovered_at": "2026-12-23T06:29:02.111030+00:00",
       "published_date_text": "০৫-১১-২০২৬",
       "deadline_text": null,
-      "raw_excerpt": "৯ বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের 'সহকারী পরিচালক' (৯ম গ্রেড) পদে নিয়োগের প্রজ্ঞাপন ০৫-১১-২০২৬ দেখুন",
+      "raw_excerpt": "১০ বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের 'সহকারী পরিচালক' (৯ম গ্রেড) পদে নিয়োগের প্রজ্ঞাপন ০৫-১১-২০২৬ দেখুন",
       "verification_status": "needs_human_review",
       "content_hash": "d7bf49213da1731c25e08245237493b2bcfb7ec82244ad72af9d912cc1cb4bb9"
     },
@@ -59,7 +148,7 @@
       "discovered_at": "2026-12-23T06:29:02.110885+00:00",
       "published_date_text": "২২-১১-২০২৬",
       "deadline_text": null,
-      "raw_excerpt": "৫ বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের 'ব্যক্তিগত কর্মকর্তা' (১০ম গ্রেড) পদে নিয়োগের প্রজ্ঞাপন ২২-১১-২০২৬ দেখুন",
+      "raw_excerpt": "৬ বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের 'ব্যক্তিগত কর্মকর্তা' (১০ম গ্রেড) পদে নিয়োগের প্রজ্ঞাপন ২২-১১-২০২৬ দেখুন",
       "verification_status": "needs_human_review",
       "content_hash": "0a7cb1283bafe80ee3018d0c5c2894f82db1455bedfd7d702c207141657d4d44"
     }

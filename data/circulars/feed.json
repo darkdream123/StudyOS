@@ -1,9 +1,67 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T06:26:06.444Z",
+  "generated_at": "2026-12-23T06:29:02.933990+00:00",
   "discovery_only": true,
   "verification_note": "Automatically discovered candidates. Confirm each notice on its issuing authority before relying on it.",
-  "sources_checked": [],
-  "source_errors": [],
-  "items": []
+  "sources_checked": [
+    {
+      "name": "Teletalk Alljobs",
+      "url": "https://vas.teletalk.com.bd/clientLivejobs.php",
+      "type": "official_aggregator"
+    },
+    {
+      "name": "BPSC notifications",
+      "url": "https://bpsc.gov.bd/pages/notification-circulars",
+      "type": "official"
+    },
+    {
+      "name": "BPSC recruitment portal",
+      "url": "https://bpsc.teletalk.com.bd/",
+      "type": "official"
+    }
+  ],
+  "source_errors": [
+    {
+      "source": "Teletalk Alljobs",
+      "error": "HTTPSConnectionPool(host='vas.teletalk.com.bd', port=443): Max retries exceeded with url: /clientLivejobs.php (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))"
+    },
+    {
+      "source": "BPSC recruitment portal",
+      "error": "HTTPSConnectionPool(host='bpsc.teletalk.com.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))"
+    }
+  ],
+  "items": [
+    {
+      "id": "d7bf49213da1731c25e0",
+      "title": "দেখুন",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "BPSC notifications",
+      "source_type": "official",
+      "source_url": "https://bpsc.gov.bd/pages/notification-circulars/বাংলাদেশ-সরকারী-কর্ম-কমিশন-সচিবালয়ের-সহকারী-পরিচালক-৯ম-গ্রেড-পদে-নিয়োগপত্র-vrue77-6aec66ba47e3ef92265f2843",
+      "listing_url": "https://bpsc.gov.bd/pages/notification-circulars",
+      "discovered_at": "2026-12-23T06:29:02.111030+00:00",
+      "published_date_text": "০৫-১১-২০২৬",
+      "deadline_text": null,
+      "raw_excerpt": "৯ বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের 'সহকারী পরিচালক' (৯ম গ্রেড) পদে নিয়োগের প্রজ্ঞাপন ০৫-১১-২০২৬ দেখুন",
+      "verification_status": "needs_human_review",
+      "content_hash": "d7bf49213da1731c25e08245237493b2bcfb7ec82244ad72af9d912cc1cb4bb9"
+    },
+    {
+      "id": "0a7cb1283bafe80ee301",
+      "title": "দেখুন",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "BPSC notifications",
+      "source_type": "official",
+      "source_url": "https://bpsc.gov.bd/pages/notification-circulars/বাংলাদেশ-সরকারী-কর্ম-কমিশন-সচিবালয়ের-ব্যক্তিগত-কর্মকর্তা-১০ম-গ্রেড-পদে-নিয়োগের-প্রজ্ঞাপন-nzfatj-6b02b16088a6e7617a0319bc",
+      "listing_url": "https://bpsc.gov.bd/pages/notification-circulars",
+      "discovered_at": "2026-12-23T06:29:02.110885+00:00",
+      "published_date_text": "২২-১১-২০২৬",
+      "deadline_text": null,
+      "raw_excerpt": "৫ বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের 'ব্যক্তিগত কর্মকর্তা' (১০ম গ্রেড) পদে নিয়োগের প্রজ্ঞাপন ২২-১১-২০২৬ দেখুন",
+      "verification_status": "needs_human_review",
+      "content_hash": "0a7cb1283bafe80ee3018d0c5c2894f82db1455bedfd7d702c207141657d4d44"
+    }
+  ]
 }

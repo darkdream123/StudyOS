@@ -61,7 +61,10 @@ def extract(source, html):
 
 def main():
     all_rows, errors = [], []
-    for source in SOURCES:
+    target = Path("data/circulars/feed.json")
+    previous = {}
+    if target.exists():
+        try:\n            previous = json.loads(target.read_text(encoding="utf-8"))\n        except Exception:\n            previous = {}\n    old_by_hash = {item.get("content_hash"): item for item in previous.get("items", [])}\n    for source in SOURCES:
         try:
             rows = extract(source, fetch(source["url"]))
             all_rows.extend(rows)

@@ -5,7 +5,9 @@ on:
   push:
     paths:
       - "capacitor.config.json"
+      - "www/**"
       - "package.json"
+      - "www/**"
       - ".github/workflows/android-apk.yml"
 
 permissions:

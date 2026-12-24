@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T18:58:57.746460+00:00",
+  "generated_at": "2026-12-24T06:00:24.131208+00:00",
   "discovery_only": true,
   "verification_note": "Automatically discovered candidates. Confirm each notice on its issuing authority before relying on it.",
   "sources_checked": [
@@ -57,10 +57,6 @@
     {
       "source": "BPSC recruitment portal",
       "error": "HTTPSConnectionPool(host='bpsc.teletalk.com.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))"
-    },
-    {
-      "source": "Bangladesh Bank e-Recruitment",
-      "error": "HTTPSConnectionPool(host='erecruitment.bb.org.bd', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='erecruitment.bb.org.bd', port=443): Failed to resolve 'erecruitment.bb.org.bd' ([Errno -3] Temporary failure in name resolution)\"))"
     },
     {
       "source": "NTRCA",

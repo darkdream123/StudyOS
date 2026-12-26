@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T12:59:24.097891+00:00",
+  "generated_at": "2026-12-26T21:48:15.649041+00:00",
   "discovery_only": true,
   "verification_note": "Automatically discovered candidates. Confirm each notice on its issuing authority before relying on it.",
   "sources_checked": [
@@ -59,8 +59,12 @@
       "error": "HTTPSConnectionPool(host='bpsc.teletalk.com.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))"
     },
     {
+      "source": "Bangladesh Bank e-Recruitment",
+      "error": "HTTPSConnectionPool(host='erecruitment.bb.org.bd', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='erecruitment.bb.org.bd', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+    },
+    {
       "source": "NTRCA",
-      "error": "HTTPSConnectionPool(host='ntrca.gov.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+      "error": "HTTPSConnectionPool(host='ntrca.gov.bd', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ntrca.gov.bd', port=443) at 0x7f051e48e870>, 'Connection to ntrca.gov.bd timed out. (connect timeout=25)'))"
     },
     {
       "source": "Directorate of Primary Education",

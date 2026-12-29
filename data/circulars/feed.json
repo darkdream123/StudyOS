@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T07:03:24.470381+00:00",
+  "generated_at": "2026-12-29T19:56:40.237172+00:00",
   "discovery_only": true,
   "verification_note": "Automatically discovered candidates. Confirm each notice on its issuing authority before relying on it.",
   "sources_checked": [
@@ -59,8 +59,12 @@
       "error": "HTTPSConnectionPool(host='bpsc.teletalk.com.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))"
     },
     {
+      "source": "Bangladesh Bank e-Recruitment",
+      "error": "HTTPSConnectionPool(host='erecruitment.bb.org.bd', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='erecruitment.bb.org.bd', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+    },
+    {
       "source": "NTRCA",
-      "error": "HTTPSConnectionPool(host='ntrca.gov.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+      "error": "HTTPSConnectionPool(host='ntrca.gov.bd', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ntrca.gov.bd', port=443) at 0x7ff5d442ea20>, 'Connection to ntrca.gov.bd timed out. (connect timeout=25)'))"
     },
     {
       "source": "Directorate of Primary Education",
@@ -69,20 +73,52 @@
   ],
   "items": [
     {
-      "id": "a64a972edefd516e929a",
-      "title": "জরুরি বিজ্ঞপ্তি: ট্রেনের অগ্রিম টিকেট সংগ্রহের সময়সূচি পরিবর্তন ২৪-১২-২০২৬ নতুন সাধারণ",
+      "id": "e4d18bd240f3ee513c7b",
+      "title": "বাংলাদেশ রেলওয়ের \"ট্রেন কন্ট্রোলার” (রাজস্বখাতভুক্ত) পদে ১১ (এগারো) জন প্রার্থীর নিয়োগাদেশ। ২৯-১২-২০২৬ নতুন সাধারণ",
       "organization": null,
       "category": "recruitment_notice",
       "source_name": "Bangladesh Railway",
       "source_type": "official",
-      "source_url": "https://railway.gov.bd/pages/notices/জরুরি-বিজ্ঞপ্তি-ট্রেনের-অগ্রিম-টিকেট-সংগ্রহের-সময়সূচি-পরিবর্তন-adw9j3-6b2cdbf1a3811bf3614dd9d1",
+      "source_url": "https://railway.gov.bd/pages/notices/বাংলাদেশ-রেলওয়ের-ট্রেন-কন্ট্রোলার-রাজস্বখাতভুক্ত-পদে-১১-এগারো-জন-প্রার্থীর-নিয়োগাদেশ-frrh8b-6b338f5d0d6bec1e4a8834c2",
       "listing_url": "https://railway.gov.bd/",
-      "discovered_at": "2026-12-24T13:50:38.459618+00:00",
-      "published_date_text": "২৪-১২-২০২৬",
+      "discovered_at": "2026-12-29T19:56:40.235161+00:00",
+      "published_date_text": "২৯-১২-২০২৬",
       "deadline_text": null,
-      "raw_excerpt": "জরুরি বিজ্ঞপ্তি: ট্রেনের অগ্রিম টিকেট সংগ্রহের সময়সূচি পরিবর্তন ২৪-১২-২০২৬ নতুন সাধারণ",
+      "raw_excerpt": "বাংলাদেশ রেলওয়ের \"ট্রেন কন্ট্রোলার” (রাজস্বখাতভুক্ত) পদে ১১ (এগারো) জন প্রার্থীর নিয়োগাদেশ। ২৯-১২-২০২৬ নতুন সাধারণ",
       "verification_status": "needs_human_review",
-      "content_hash": "a64a972edefd516e929ab457c93c48926c1adfa08072efcad35df42e9b3fa49f"
+      "content_hash": "e4d18bd240f3ee513c7b2dacb9c3e7cc4999403d22131c9dbf454d10ce13f603"
+    },
+    {
+      "id": "9c9f805b1f66dccb4fb3",
+      "title": "বাংলাদেশ রেলওয়ের \"ট্রাফিক এ্যাপ্রেন্টিস\" (রাজস্বখাতভুক্ত) পদে ০৪ (চার) জন প্রার্থীর নিয়োগাদেশ। ২৯-১২-২০২৬ নতুন সাধারণ",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "Bangladesh Railway",
+      "source_type": "official",
+      "source_url": "https://railway.gov.bd/pages/notices/বাংলাদেশ-রেলওয়ের-ট্রাফিক-এ্যাপ্রেন্টিস-রাজস্বখাতভুক্ত-পদে-০৪-চার-জন-প্রার্থীর-নিয়োগাদেশ-r0i9a5-6b338fcf6d28c67c7c1f55ba",
+      "listing_url": "https://railway.gov.bd/",
+      "discovered_at": "2026-12-29T19:56:40.235094+00:00",
+      "published_date_text": "২৯-১২-২০২৬",
+      "deadline_text": null,
+      "raw_excerpt": "বাংলাদেশ রেলওয়ের \"ট্রাফিক এ্যাপ্রেন্টিস\" (রাজস্বখাতভুক্ত) পদে ০৪ (চার) জন প্রার্থীর নিয়োগাদেশ। ২৯-১২-২০২৬ নতুন সাধারণ",
+      "verification_status": "needs_human_review",
+      "content_hash": "9c9f805b1f66dccb4fb3fee689e968a1f9a83b6939316776ceb198ae9bad0306"
+    },
+    {
+      "id": "3855a86e9c016ed033e3",
+      "title": "বাংলাদেশ রেলওয়ের \"ট্রেন পরীক্ষক\" (রাজস্বখাতভুক্ত) পদে ০৯ (নয়) জন প্রার্থীর নিয়োগাদেশ। ২৯-১২-২০২৬ নতুন সাধারণ",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "Bangladesh Railway",
+      "source_type": "official",
+      "source_url": "https://railway.gov.bd/pages/notices/বাংলাদেশ-রেলওয়ের-ট্রেন-পরীক্ষক-রাজস্বখাতভুক্ত-পদে-০৯-নয়-জন-প্রার্থীর-নিয়োগাদেশ-59il8b-6b339049cf0a32488d054526",
+      "listing_url": "https://railway.gov.bd/",
+      "discovered_at": "2026-12-29T19:56:40.235015+00:00",
+      "published_date_text": "২৯-১২-২০২৬",
+      "deadline_text": null,
+      "raw_excerpt": "বাংলাদেশ রেলওয়ের \"ট্রেন পরীক্ষক\" (রাজস্বখাতভুক্ত) পদে ০৯ (নয়) জন প্রার্থীর নিয়োগাদেশ। ২৯-১২-২০২৬ নতুন সাধারণ",
+      "verification_status": "needs_human_review",
+      "content_hash": "3855a86e9c016ed033e3954a9e4d318037019097a767ced0b2e14aa09c9a5c1f"
     },
     {
       "id": "c0eb4f48f140dad5e874",

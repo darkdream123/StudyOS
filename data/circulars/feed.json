@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T19:56:40.237172+00:00",
+  "generated_at": "2026-12-30T06:21:14.638986+00:00",
   "discovery_only": true,
   "verification_note": "Automatically discovered candidates. Confirm each notice on its issuing authority before relying on it.",
   "sources_checked": [
@@ -59,12 +59,8 @@
       "error": "HTTPSConnectionPool(host='bpsc.teletalk.com.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))"
     },
     {
-      "source": "Bangladesh Bank e-Recruitment",
-      "error": "HTTPSConnectionPool(host='erecruitment.bb.org.bd', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='erecruitment.bb.org.bd', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
-    },
-    {
       "source": "NTRCA",
-      "error": "HTTPSConnectionPool(host='ntrca.gov.bd', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ntrca.gov.bd', port=443) at 0x7ff5d442ea20>, 'Connection to ntrca.gov.bd timed out. (connect timeout=25)'))"
+      "error": "HTTPSConnectionPool(host='ntrca.gov.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     {
       "source": "Directorate of Primary Education",
@@ -73,20 +69,20 @@
   ],
   "items": [
     {
-      "id": "e4d18bd240f3ee513c7b",
-      "title": "বাংলাদেশ রেলওয়ের \"ট্রেন কন্ট্রোলার” (রাজস্বখাতভুক্ত) পদে ১১ (এগারো) জন প্রার্থীর নিয়োগাদেশ। ২৯-১২-২০২৬ নতুন সাধারণ",
+      "id": "a3c69f072d736c7c51d5",
+      "title": "বাংলাদেশ রেলওয়ের \"ট্রেড এ্যাপ্রেন্টিস” (রাজস্বখাতভুক্ত) পদে ৫৩ (তিপ্পান্ন) জন প্রার্থীর নিয়োগাদেশ। ২৯-১২-২০২৬ নতুন সাধারণ",
       "organization": null,
       "category": "recruitment_notice",
       "source_name": "Bangladesh Railway",
       "source_type": "official",
-      "source_url": "https://railway.gov.bd/pages/notices/বাংলাদেশ-রেলওয়ের-ট্রেন-কন্ট্রোলার-রাজস্বখাতভুক্ত-পদে-১১-এগারো-জন-প্রার্থীর-নিয়োগাদেশ-frrh8b-6b338f5d0d6bec1e4a8834c2",
+      "source_url": "https://railway.gov.bd/pages/notices/বাংলাদেশ-রেলওয়ের-ট্রেড-এ্যাপ্রেন্টিস-রাজস্বখাতভুক্ত-পদে-৫৩-তিপ্পান্ন-জন-প্রার্থীর-নিয়োগাদেশ-310r5c-6b338f2f11e9304ed4033835",
       "listing_url": "https://railway.gov.bd/",
-      "discovered_at": "2026-12-29T19:56:40.235161+00:00",
+      "discovered_at": "2026-12-30T06:21:14.637294+00:00",
       "published_date_text": "২৯-১২-২০২৬",
       "deadline_text": null,
-      "raw_excerpt": "বাংলাদেশ রেলওয়ের \"ট্রেন কন্ট্রোলার” (রাজস্বখাতভুক্ত) পদে ১১ (এগারো) জন প্রার্থীর নিয়োগাদেশ। ২৯-১২-২০২৬ নতুন সাধারণ",
+      "raw_excerpt": "বাংলাদেশ রেলওয়ের \"ট্রেড এ্যাপ্রেন্টিস” (রাজস্বখাতভুক্ত) পদে ৫৩ (তিপ্পান্ন) জন প্রার্থীর নিয়োগাদেশ। ২৯-১২-২০২৬ নতুন সাধারণ",
       "verification_status": "needs_human_review",
-      "content_hash": "e4d18bd240f3ee513c7b2dacb9c3e7cc4999403d22131c9dbf454d10ce13f603"
+      "content_hash": "a3c69f072d736c7c51d553e3fc1627edc8a63d37608386ce60b7e3b8fb082ae1"
     },
     {
       "id": "9c9f805b1f66dccb4fb3",

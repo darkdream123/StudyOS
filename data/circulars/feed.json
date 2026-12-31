@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T14:40:57.764935+00:00",
+  "generated_at": "2026-12-31T23:35:52.087054+00:00",
   "discovery_only": true,
   "verification_note": "Automatically discovered candidates. Confirm each notice on its issuing authority before relying on it.",
   "sources_checked": [
@@ -59,15 +59,63 @@
       "error": "HTTPSConnectionPool(host='bpsc.teletalk.com.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))"
     },
     {
-      "source": "NTRCA",
-      "error": "HTTPSConnectionPool(host='ntrca.gov.bd', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ntrca.gov.bd', port=443) at 0x7f86c13728a0>, 'Connection to ntrca.gov.bd timed out. (connect timeout=25)'))"
+      "source": "Bangladesh Bank e-Recruitment",
+      "error": "HTTPSConnectionPool(host='erecruitment.bb.org.bd', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='erecruitment.bb.org.bd', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
     },
     {
-      "source": "Directorate of Primary Education",
-      "error": "HTTPSConnectionPool(host='dpe.gov.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+      "source": "NTRCA",
+      "error": "HTTPSConnectionPool(host='ntrca.gov.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     }
   ],
   "items": [
+    {
+      "id": "5338f5d479b75fea075d",
+      "title": "প্রজ্ঞাপন/বিজ্ঞপ্তি/পরিপত্র",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "Directorate of Primary Education",
+      "source_type": "official",
+      "source_url": "https://dpe.gov.bd/pages/notification-circulars",
+      "listing_url": "https://dpe.gov.bd/",
+      "discovered_at": "2026-12-31T23:35:49.978737+00:00",
+      "published_date_text": null,
+      "deadline_text": null,
+      "raw_excerpt": "প্রজ্ঞাপন/বিজ্ঞপ্তি/পরিপত্র",
+      "verification_status": "needs_human_review",
+      "content_hash": "5338f5d479b75fea075d23abce323bad005f0ae3c9fb4828dddd3a9f6ad27060"
+    },
+    {
+      "id": "fd016eb3e362aee096b3",
+      "title": "প্রজ্ঞাপন/বিজ্ঞপ্তি",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "Directorate of Primary Education",
+      "source_type": "official",
+      "source_url": "https://dpe.gov.bd/pages/notification-circulars",
+      "listing_url": "https://dpe.gov.bd/",
+      "discovered_at": "2026-12-31T23:35:49.978574+00:00",
+      "published_date_text": null,
+      "deadline_text": null,
+      "raw_excerpt": "প্রজ্ঞাপন/বিজ্ঞপ্তি",
+      "verification_status": "needs_human_review",
+      "content_hash": "fd016eb3e362aee096b39e38d3dbc9c33b02a5e31c1015cc72f7de8cc9aa9ad6"
+    },
+    {
+      "id": "4be7c2882a5b5d5e73ab",
+      "title": "সংবাদ/টেন্ডার/EOI/অন্যান্য",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "Directorate of Primary Education",
+      "source_type": "official",
+      "source_url": "https://dpe.gov.bd/",
+      "listing_url": "https://dpe.gov.bd/",
+      "discovered_at": "2026-12-31T23:35:49.978491+00:00",
+      "published_date_text": null,
+      "deadline_text": null,
+      "raw_excerpt": "সংবাদ/টেন্ডার/EOI/অন্যান্য প্রজ্ঞাপন/বিজ্ঞপ্তি বাজেট টেন্ডার নোটিশ অফিস আদেশ প্রজ্ঞাপন/বিজ্ঞপ্তি/পরিপত্র বিভাগীয় অনাপত্তি",
+      "verification_status": "needs_human_review",
+      "content_hash": "4be7c2882a5b5d5e73abceed8d4ca3d6357b2b36fb12056de65e99fe48aa3160"
+    },
     {
       "id": "e4d18bd240f3ee513c7b",
       "title": "বাংলাদেশ রেলওয়ের \"ট্রেন কন্ট্রোলার” (রাজস্বখাতভুক্ত) পদে ১১ (এগারো) জন প্রার্থীর নিয়োগাদেশ। ২৯-১২-২০২৬ নতুন সাধারণ",

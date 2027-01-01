@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "generated_at": "2027-01-01T06:50:38.780015+00:00",
+  "discovery_only": true,
+  "verification_note": "Automatically discovered candidates. Confirm each notice on its issuing authority before relying on it.",
+  "sources_checked": [
+    {
+      "name": "Teletalk Alljobs",
+      "url": "https://vas.teletalk.com.bd/clientLivejobs.php",
+      "type": "official_aggregator"
+    },
+    {
+      "name": "National Job Portal",
+      "url": "https://jobsbangladesh.gov.bd/",
+      "type": "official_aggregator"
+    },
+    {
+      "name": "BPSC notifications",
+      "url": "https://bpsc.gov.bd/pages/notification-circulars",
+      "type": "official"
+    },
+    {
+      "name": "BPSC recruitment portal",
+      "url": "https://bpsc.teletalk.com.bd/",
+      "type": "official"
+    },
+    {
+      "name": "Bangladesh Bank e-Recruitment",
+      "url": "https://erecruitment.bb.org.bd/",
+      "type": "official"
+    },
+    {
+      "name": "NTRCA",
+      "url": "https://ntrca.gov.bd/",
+      "type": "official"
+    },
+    {
+      "name": "Directorate of Primary Education",
+      "url": "https://dpe.gov.bd/",
+      "type": "official"
+    },
+    {
+      "name": "Bangladesh Railway",
+      "url": "https://railway.gov.bd/",
+      "type": "official"
+    }
+  ],
+  "source_errors": [
+    {
+      "source": "Teletalk Alljobs",
+      "error": "HTTPSConnectionPool(host='vas.teletalk.com.bd', port=443): Max retries exceeded with url: /clientLivejobs.php (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))"
+    },
+    {
+      "source": "National Job Portal",
+      "error": "HTTPSConnectionPool(host='jobsbangladesh.gov.bd', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jobsbangladesh.gov.bd', port=443): Failed to resolve 'jobsbangladesh.gov.bd' ([Errno -2] Name or service not known)\"))"
+    },
+    {
+      "source": "BPSC recruitment portal",
+      "error": "HTTPSConnectionPool(host='bpsc.teletalk.com.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))"
+    },
+    {
+      "source": "NTRCA",
+      "error": "HTTPSConnectionPool(host='ntrca.gov.bd', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+    }
+  ],
+  "items": [
+    {
+      "id": "5338f5d479b75fea075d",
+      "title": "প্রজ্ঞাপন/বিজ্ঞপ্তি/পরিপত্র",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "Directorate of Primary Education",
+      "source_type": "official",
+      "source_url": "https://dpe.gov.bd/pages/notification-circulars",
+      "listing_url": "https://dpe.gov.bd/",
+      "discovered_at": "2026-12-31T23:35:49.978737+00:00",
+      "published_date_text": null,
+      "deadline_text": null,
+      "raw_excerpt": "প্রজ্ঞাপন/বিজ্ঞপ্তি/পরিপত্র",
+      "verification_status": "needs_human_review",
+      "content_hash": "5338f5d479b75fea075d23abce323bad005f0ae3c9fb4828dddd3a9f6ad27060"
+    },
+    {
+      "id": "fd016eb3e362aee096b3",
+      "title": "প্রজ্ঞাপন/বিজ্ঞপ্তি",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "Directorate of Primary Education",
+      "source_type": "official",
+      "source_url": "https://dpe.gov.bd/pages/notification-circulars",
+      "listing_url": "https://dpe.gov.bd/",
+      "discovered_at": "2026-12-31T23:35:49.978574+00:00",
+      "published_date_text": null,
+      "deadline_text": null,
+      "raw_excerpt": "প্রজ্ঞাপন/বিজ্ঞপ্তি",
+      "verification_status": "needs_human_review",
+      "content_hash": "fd016eb3e362aee096b39e38d3dbc9c33b02a5e31c1015cc72f7de8cc9aa9ad6"
+    },
+    {
+      "id": "4be7c2882a5b5d5e73ab",
+      "title": "সংবাদ/টেন্ডার/EOI/অন্যান্য",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "Directorate of Primary Education",
+      "source_type": "official",
+      "source_url": "https://dpe.gov.bd/",
+      "listing_url": "https://dpe.gov.bd/",
+      "discovered_at": "2026-12-31T23:35:49.978491+00:00",
+      "published_date_text": null,
+      "deadline_text": null,
+      "raw_excerpt": "সংবাদ/টেন্ডার/EOI/অন্যান্য প্রজ্ঞাপন/বিজ্ঞপ্তি বাজেট টেন্ডার নোটিশ অফিস আদেশ প্রজ্ঞাপন/বিজ্ঞপ্তি/পরিপত্র বিভাগীয় অনাপত্তি",
+      "verification_status": "needs_human_review",
+      "content_hash": "4be7c2882a5b5d5e73abceed8d4ca3d6357b2b36fb12056de65e99fe48aa3160"
+    },
+    {
+      "id": "e4d18bd240f3ee513c7b",
+      "title": "বাংলাদেশ রেলওয়ের \"ট্রেন কন্ট্রোলার” (রাজস্বখাতভুক্ত) পদে ১১ (এগারো) জন প্রার্থীর নিয়োগাদেশ। ২৯-১২-২০২৬ নতুন সাধারণ",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "Bangladesh Railway",
+      "source_type": "official",
+      "source_url": "https://railway.gov.bd/pages/notices/বাংলাদেশ-রেলওয়ের-ট্রেন-কন্ট্রোলার-রাজস্বখাতভুক্ত-পদে-১১-এগারো-জন-প্রার্থীর-নিয়োগাদেশ-frrh8b-6b338f5d0d6bec1e4a8834c2",
+      "listing_url": "https://railway.gov.bd/",
+      "discovered_at": "2026-12-30T19:30:05.410195+00:00",
+      "published_date_text": "২৯-১২-২০২৬",
+      "deadline_text": null,
+      "raw_excerpt": "বাংলাদেশ রেলওয়ের \"ট্রেন কন্ট্রোলার” (রাজস্বখাতভুক্ত) পদে ১১ (এগারো) জন প্রার্থীর নিয়োগাদেশ। ২৯-১২-২০২৬ নতুন সাধারণ",
+      "verification_status": "needs_human_review",
+      "content_hash": "e4d18bd240f3ee513c7b2dacb9c3e7cc4999403d22131c9dbf454d10ce13f603"
+    },
+    {
+      "id": "9c9f805b1f66dccb4fb3",
+      "title": "বাংলাদেশ রেলওয়ের \"ট্রাফিক এ্যাপ্রেন্টিস\" (রাজস্বখাতভুক্ত) পদে ০৪ (চার) জন প্রার্থীর নিয়োগাদেশ। ২৯-১২-২০২৬ নতুন সাধারণ",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "Bangladesh Railway",
+      "source_type": "official",
+      "source_url": "https://railway.gov.bd/pages/notices/বাংলাদেশ-রেলওয়ের-ট্রাফিক-এ্যাপ্রেন্টিস-রাজস্বখাতভুক্ত-পদে-০৪-চার-জন-প্রার্থীর-নিয়োগাদেশ-r0i9a5-6b338fcf6d28c67c7c1f55ba",
+      "listing_url": "https://railway.gov.bd/",
+      "discovered_at": "2026-12-29T19:56:40.235094+00:00",
+      "published_date_text": "২৯-১২-২০২৬",
+      "deadline_text": null,
+      "raw_excerpt": "বাংলাদেশ রেলওয়ের \"ট্রাফিক এ্যাপ্রেন্টিস\" (রাজস্বখাতভুক্ত) পদে ০৪ (চার) জন প্রার্থীর নিয়োগাদেশ। ২৯-১২-২০২৬ নতুন সাধারণ",
+      "verification_status": "needs_human_review",
+      "content_hash": "9c9f805b1f66dccb4fb3fee689e968a1f9a83b6939316776ceb198ae9bad0306"
+    },
+    {
+      "id": "3855a86e9c016ed033e3",
+      "title": "বাংলাদেশ রেলওয়ের \"ট্রেন পরীক্ষক\" (রাজস্বখাতভুক্ত) পদে ০৯ (নয়) জন প্রার্থীর নিয়োগাদেশ। ২৯-১২-২০২৬ নতুন সাধারণ",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "Bangladesh Railway",
+      "source_type": "official",
+      "source_url": "https://railway.gov.bd/pages/notices/বাংলাদেশ-রেলওয়ের-ট্রেন-পরীক্ষক-রাজস্বখাতভুক্ত-পদে-০৯-নয়-জন-প্রার্থীর-নিয়োগাদেশ-59il8b-6b339049cf0a32488d054526",
+      "listing_url": "https://railway.gov.bd/",
+      "discovered_at": "2026-12-29T19:56:40.235015+00:00",
+      "published_date_text": "২৯-১২-২০২৬",
+      "deadline_text": null,
+      "raw_excerpt": "বাংলাদেশ রেলওয়ের \"ট্রেন পরীক্ষক\" (রাজস্বখাতভুক্ত) পদে ০৯ (নয়) জন প্রার্থীর নিয়োগাদেশ। ২৯-১২-২০২৬ নতুন সাধারণ",
+      "verification_status": "needs_human_review",
+      "content_hash": "3855a86e9c016ed033e3954a9e4d318037019097a767ced0b2e14aa09c9a5c1f"
+    },
+    {
+      "id": "c0eb4f48f140dad5e874",
+      "title": "নিয়োগ সংক্রান্ত বিজ্ঞপ্তি",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "Bangladesh Railway",
+      "source_type": "official",
+      "source_url": "https://railway.gov.bd/pages/common-documents?filters=%7B%22doctype%22%3A%20%22691995ef933eb65569ddc1e3%22%7D",
+      "listing_url": "https://railway.gov.bd/",
+      "discovered_at": "2026-12-23T18:58:57.741948+00:00",
+      "published_date_text": null,
+      "deadline_text": null,
+      "raw_excerpt": "নিয়োগ সংক্রান্ত বিজ্ঞপ্তি",
+      "verification_status": "needs_human_review",
+      "content_hash": "c0eb4f48f140dad5e874d5839eea70d65f9d5c18fd0a8cde17a9e10ec238ab4c"
+    },
+    {
+      "id": "a1fa6077869cbc1f2308",
+      "title": "বিজ্ঞপ্তি",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "Bangladesh Railway",
+      "source_type": "official",
+      "source_url": "https://railway.gov.bd/",
+      "listing_url": "https://railway.gov.bd/",
+      "discovered_at": "2026-12-23T18:58:57.741740+00:00",
+      "published_date_text": null,
+      "deadline_text": null,
+      "raw_excerpt": "বিজ্ঞপ্তি টেন্ডার/NOA/EOI নোটিশ ই-জিপি পুনর্বাসন পরিকল্পনা নিয়োগ সংক্রান্ত বিজ্ঞপ্তি",
+      "verification_status": "needs_human_review",
+      "content_hash": "a1fa6077869cbc1f2308da45c577e0a7c426f964191ca510fca0a3e7f7b34500"
+    },
+    {
+      "id": "d7bf49213da1731c25e0",
+      "title": "দেখুন",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "BPSC notifications",
+      "source_type": "official",
+      "source_url": "https://bpsc.gov.bd/pages/notification-circulars/বাংলাদেশ-সরকারী-কর্ম-কমিশন-সচিবালয়ের-সহকারী-পরিচালক-৯ম-গ্রেড-পদে-নিয়োগপত্র-vrue77-6aec66ba47e3ef92265f2843",
+      "listing_url": "https://bpsc.gov.bd/pages/notification-circulars",
+      "discovered_at": "2026-12-23T06:29:02.111030+00:00",
+      "published_date_text": "০৫-১১-২০২৬",
+      "deadline_text": null,
+      "raw_excerpt": "১০ বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের 'সহকারী পরিচালক' (৯ম গ্রেড) পদে নিয়োগের প্রজ্ঞাপন ০৫-১১-২০২৬ দেখুন",
+      "verification_status": "needs_human_review",
+      "content_hash": "d7bf49213da1731c25e08245237493b2bcfb7ec82244ad72af9d912cc1cb4bb9"
+    },
+    {
+      "id": "0a7cb1283bafe80ee301",
+      "title": "দেখুন",
+      "organization": null,
+      "category": "recruitment_notice",
+      "source_name": "BPSC notifications",
+      "source_type": "official",
+      "source_url": "https://bpsc.gov.bd/pages/notification-circulars/বাংলাদেশ-সরকারী-কর্ম-কমিশন-সচিবালয়ের-ব্যক্তিগত-কর্মকর্তা-১০ম-গ্রেড-পদে-নিয়োগের-প্রজ্ঞাপন-nzfatj-6b02b16088a6e7617a0319bc",
+      "listing_url": "https://bpsc.gov.bd/pages/notification-circulars",
+      "discovered_at": "2026-12-23T06:29:02.110885+00:00",
+      "published_date_text": "২২-১১-২০২৬",
+      "deadline_text": null,
+      "raw_excerpt": "৬ বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের 'ব্যক্তিগত কর্মকর্তা' (১০ম গ্রেড) পদে নিয়োগের প্রজ্ঞাপন ২২-১১-২০২৬ দেখুন",
+      "verification_status": "needs_human_review",
+      "content_hash": "0a7cb1283bafe80ee3018d0c5c2894f82db1455bedfd7d702c207141657d4d44"
+    }
+  ]
+}

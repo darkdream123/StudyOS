@@ -37,5 +37,18 @@ This release is local-first. Study records live in browser storage on the device
 ## Deployment
 Static Vercel deployment; no build command or paid API required.
 
+## Bangladesh Job Preparation
+- Job Prep Studio: `job-prep.html`
+- Circular discovery dashboard: `circulars.html`
+- Scheduled public-source discovery workflow: every 6 hours via GitHub Actions; results are marked `needs_human_review` until verified.
+- Android debug APK workflow: GitHub Actions → Build Android debug APK. The APK is a remote-content wrapper and requires internet for current content.
+
+## Roadmap
+- Cloud sync with explicit opt-in
+- Calendar integration and recurring plans
+- Timed quiz engine and question import
+- Charts and subject-level analytics
+- Accessibility and automated test coverage
+
 ## License
 Application code is MIT licensed. Third-party content has its own license and is not automatically covered by the code license.

@@ -9,7 +9,8 @@ const t=k=>(tr[db.lang]||tr.en)[k]||k;
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>{try{const x=new URL(String(u));return (x.protocol==="https:"||x.protocol==="http:")&&!!x.hostname}catch{return false}};
 const today=()=>new Date().toLocaleString("sv-SE",{timeZone:"Asia/Dhaka"}).slice(0,10);
-function shell(){document.querySelectorAll("[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===page));document.querySelector("#page-title").textContent=t(page);document.querySelector("#today").textContent=new Date().toLocaleDateString(db.lang==="bn"?"bn-BD":"en-US",{weekday:"long",month:"long",day:"numeric"}).toUpperCase();document.querySelector("#lang").textContent=db.lang==="en"?"বাংলা":"English";document.querySelectorAll("[data-i18n]").forEach(e=>e.textContent=t(e.dataset.i18n));render()}
+function applyTheme(name){const allowed=["dark","midnight","ocean","forest","violet"];const theme=allowed.includes(name)?name:"dark";document.body.dataset.theme=theme;localStorage.setItem("studyos-theme",theme);const el=document.querySelector("#themeSelect");if(el)el.value=theme;}
+function shell(){applyTheme(localStorage.getItem("studyos-theme")||"dark");document.querySelectorAll("[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===page));document.querySelector("#page-title").textContent=t(page);document.querySelector("#today").textContent=new Date().toLocaleDateString(db.lang==="bn"?"bn-BD":"en-US",{weekday:"long",month:"long",day:"numeric"}).toUpperCase();document.querySelector("#lang").textContent=db.lang==="en"?"বাংলা":"English";document.querySelectorAll("[data-i18n]").forEach(e=>e.textContent=t(e.dataset.i18n));render()}
 function stat(label,value,note){return `<div class="card"><div class="stat-label">${label}</div><div class="stat-value">${value}</div><div class="stat-note">${note||" "}</div></div>`}
 function empty(){return `<div class="empty">${t("noData")}</div>`}
 function taskList(items){return items.length?`<div class="list">${items.map(x=>`<div class="list-item"><input class="check" type="checkbox" ${x.done?"checked":""} onchange="toggleTask('${x.id}')"><div class="grow"><strong style="${x.done?'text-decoration:line-through;color:#8192a8':''}">${esc(x.title)}</strong><small>${esc(x.subject||"General")} · ${esc(x.date||"No date")} · ${esc(x.priority||"Normal")}</small></div><button class="btn secondary" onclick="del('tasks','${x.id}')">×</button></div>`).join("")}</div>`:empty()}
@@ -44,5 +45,6 @@ function clearData(){if(confirm(t("confirm"))){db=structuredClone(defaults);save
 document.querySelector("#nav").addEventListener("click",e=>{let b=e.target.closest("[data-page]");if(b)go(b.dataset.page)});
 document.querySelector("#menu").onclick=()=>document.querySelector("#sidebar").classList.toggle("open");
 document.querySelector("#lang").onclick=()=>{db.lang=db.lang==="en"?"bn":"en";save();shell()};
+document.querySelector("#themeSelect").addEventListener("change",e=>applyTheme(e.target.value));
 if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
 shell();

@@ -1,7 +1,7 @@
 # Bangladesh Job-Exam Preparation Apps — Product Research
 
-Research date: 23 December 2026  
-Product: Study OS / Bangladesh Job Prep Studio  
+Research date: 23 December 2026
+Product: Study OS / Bangladesh Job Prep Studio
 Scope: Google Play Store listings and publicly visible review excerpts. Store descriptions are publisher claims, not independently audited product capabilities.
 
 ## Executive summary

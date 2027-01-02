@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import{scheduleReview}from'../src/spaced-repetition.js';
+test('resets interval after failed recall',()=>{const r=scheduleReview({quality:2,repetitions:3,intervalDays:15,easeFactor:2.5,reviewedAt:'2026-12-22'});assert.equal(r.intervalDays,1);assert.equal(r.repetitions,0);assert.equal(r.dueDate,'2026-12-23')});
+test('increases successful recall interval and keeps ease factor above 1.3',()=>{const a=scheduleReview({quality:4,repetitions:0,intervalDays:0,easeFactor:2.5,reviewedAt:'2026-12-22'}),b=scheduleReview({quality:3,repetitions:2,intervalDays:6,easeFactor:1.3,reviewedAt:'2026-12-22'});assert.equal(a.intervalDays,1);assert.ok(b.easeFactor>=1.3);assert.ok(b.intervalDays>=7)});

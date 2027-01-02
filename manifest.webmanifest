@@ -1,17 +1,35 @@
 {
-  "name": "Study OS",
+  "name": "Study OS — Bangladesh Job Exam Prep",
   "short_name": "Study OS",
-  "start_url": "./",
+  "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#0b1220",
+  "background_color": "#0b1422",
   "theme_color": "#101827",
-  "description": "Personal study command center",
+  "description": "Free, open-source Bangladesh job exam preparation and study planner.",
   "icons": [
     {
       "src": "assets/icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Job Exam Prep",
+      "url": "./job-prep.html",
+      "description": "Open Bangladesh job exam preparation"
+    },
+    {
+      "name": "Study Planner",
+      "url": "./index.html",
+      "description": "Open Study OS planner"
+    },
+    {
+      "name": "Mock Test",
+      "url": "./practice-lab.html",
+      "description": "Timed mock tests and flashcards"
     }
   ]
 }

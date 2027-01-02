@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import{isSafeExternalUrl}from'../src/resource-security.js';
+test('allows only absolute http and https links',()=>{assert.equal(isSafeExternalUrl('https://bpsc.gov.bd/'),true);assert.equal(isSafeExternalUrl('http://example.org/file.pdf'),true);for(const u of ['javascript:alert(1)','data:text/html,hello','/relative/path','not a url'])assert.equal(isSafeExternalUrl(u),false)})
